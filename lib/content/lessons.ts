@@ -9,6 +9,91 @@ const tx = (label: string): Col => ({ label, kind: "text" });
 const at = (label: string): Col => ({ label, kind: "artr" });
 
 export const lessons: Lesson[] = [
+  // ───────────────────────── Greetings ─────────────────────────
+  {
+    slug: "greetings",
+    title: "Greetings & how are you?",
+    ar: "التَّحِيّات",
+    summary: "Saying salām, the many Saudi ways to ask how someone is, and how to answer.",
+    sections: [
+      {
+        kind: "phrases",
+        title: "Saying hello",
+        intro: "The full Islamic greeting and its reply. The reply mirrors the greeting with و (“and”) in front and the words swapped.",
+        items: [
+          { ar: "السَّلامُ عَلَيْكُم وَرَحْمَةُ اللهِ وَبَرَكاتُه", tr: "as-salāmu ʿalaykum wa raḥmatu llāhi wa barakātuh", en: "Peace be upon you, and God’s mercy and blessings." },
+          { ar: "وَعَلَيْكُم السَّلام وَرَحْمَةُ اللهِ وَبَرَكاتُه", tr: "wa ʿalaykum as-salām wa raḥmatu llāhi wa barakātuh", en: "And upon you be peace, and God’s mercy and blessings. (reply)" },
+        ],
+      },
+      {
+        kind: "note",
+        title: "Short or long",
+        text:
+          "You can stop after السلام عليكم; the reply is then وعليكم السلام. Answering with at least as much as you were given is polite, so if someone says the full greeting, give the full reply.",
+      },
+      {
+        kind: "phrases",
+        title: "Asking how someone is",
+        intro: "Saudis often ask two or three of these in a row. They all mean roughly “how are you?”.",
+        items: [
+          { ar: "كَيْف حالَك؟", tr: "kēf ḥālak?", fusha: "كَيْفَ حالُكَ؟", en: "How are you? (to a man)" },
+          { ar: "كَيْف حالِك؟", tr: "kēf ḥālik?", fusha: "كَيْفَ حالُكِ؟", en: "How are you? (to a woman)" },
+          { ar: "كَيْف الحال؟", tr: "kēf al-ḥāl?", en: "How’s it going? (to anyone)" },
+          { ar: "وِش الأَخْبار؟", tr: "wish al-akhbār?", fusha: "ما الأَخْبار؟", en: "What’s the news? / What’s up?" },
+          { ar: "عَساك طَيِّب؟", tr: "ʿasāk ṭayyib?", fusha: "أَرْجو أَنَّكَ بِخَيْر", en: "I hope you’re well?" },
+          { ar: "إيش الجَديد؟", tr: "ēsh al-jadīd?", fusha: "ما الجَديد؟", en: "What’s new?" },
+          { ar: "بَشِّرْنا عَنَّك؟", tr: "bashshirna ʿannak?", fusha: "طَمْئِنّا عَلَيْك", en: "Give us good news about you? (how are you doing?)" },
+          { ar: "طَيِّبين؟", tr: "ṭayybīn?", en: "All well? (you and your family)" },
+          { ar: "كَيْف الأُمور؟", tr: "kēf al-umūr?", fusha: "كَيْفَ الأُمور؟", en: "How are things?" },
+        ],
+      },
+      {
+        kind: "phrases",
+        title: "Answering",
+        intro: "Start with الحمد لله, then add one of the others.",
+        items: [
+          { ar: "الحَمْدُ لله", tr: "al-ḥamdu lillāh", en: "Praise be to God (I’m fine, thank God)." },
+          { ar: "تَمام", tr: "tamām", en: "Fine / all good." },
+          { ar: "بِخَيْر", tr: "bikhēr", en: "Well / fine." },
+          { ar: "طَيِّب", tr: "ṭayyib", en: "Good / well." },
+          { ar: "أَبَشِّرَك…", tr: "abashshirak…", en: "Good news… (I’m well; reply to بشّرنا عنك)" },
+          { ar: "طَيِّبين", tr: "ṭayybīn", en: "We’re all well. (reply to طيبين؟)" },
+          { ar: "أُموري طَيِّبَة", tr: "umūri ṭayyba", en: "Things are going well for me." },
+        ],
+      },
+      {
+        kind: "note",
+        title: "بشارة: good news",
+        text:
+          "بَشِّرْنا عنك comes from بِشارة (good news): literally “give us good news about you”. The natural answer uses the same root: أبشّرك (“let me give you good news”) followed by الحمد لله or طيّب.",
+      },
+      {
+        kind: "note",
+        title: "Words that change for a woman or a group",
+        text:
+          "حالَك / عساك / بشّرنا عنّك end in -ak for a man. For a woman they end in -ik: حالِك، عساكِ، عنِّك. طيّب becomes طيّبة (ṭayyiba) for a woman and طيّبين (ṭayybīn) for a group, which is why طيبين؟ asks about the whole family.",
+      },
+      {
+        kind: "phrases",
+        title: "A typical exchange",
+        items: [
+          { ar: "السَّلامُ عَلَيْكُم، كَيْف حالَك؟ عَساك طَيِّب؟", tr: "as-salāmu ʿalaykum, kēf ḥālak? ʿasāk ṭayyib?", en: "Peace be upon you, how are you? I hope you’re well?" },
+          { ar: "وَعَلَيْكُم السَّلام، الحَمْدُ لله بِخَيْر. وِش أَخْبارَك إِنْت؟", tr: "wa ʿalaykum as-salām, al-ḥamdu lillāh bikhēr. wish akhbārak inta?", en: "And upon you be peace, fine, thank God. And how about you?" },
+          { ar: "تَمام الحَمْدُ لله، أُموري طَيِّبَة", tr: "tamām al-ḥamdu lillāh, umūri ṭayyba", en: "All good, thank God, things are going well." },
+        ],
+      },
+      {
+        kind: "tips",
+        items: [
+          "Answer with الحمد لله even if you then go on to say something is wrong. It is the expected first word.",
+          "Return the question: وإنت؟ (to a man) or وإنتي؟ (to a woman) means “and you?”.",
+          "وش and إيش both mean “what”. وش is very Saudi (Najdi), إيش is used across the Gulf and Hijaz.",
+          "Spelling: طيّب has a shadda on the ي (ṭayyib). Your notes wrote it طَيِب; the doubled y is what you hear.",
+        ],
+      },
+    ],
+  },
+
   // ───────────────────────── Pronouns & possession ─────────────────────────
   {
     slug: "pronouns",

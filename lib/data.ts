@@ -11,6 +11,11 @@ export { lessons };
 
 export const units: Unit[] = [
   {
+    id: "greetings", title: "Greetings", ar: "التحيات", tone: "indigo",
+    blurb: "Salām, asking how someone is, and how to answer.",
+    lessons: ["greetings"],
+  },
+  {
     id: "pronouns", title: "Pronouns & possession", ar: "الضمائر", tone: "maroon",
     blurb: "I, you, he… and how to say my, your, his.",
     lessons: ["pronouns", "possessive-suffixes", "gendered-nouns"],
