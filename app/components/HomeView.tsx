@@ -36,6 +36,12 @@ export default function HomeView({ units, titles, total }: { units: UnitCard[]; 
           <Link className="btn primary" href={resume?.href ?? first.href}>
             {resume ? "Continue" : "Start"}
           </Link>
+          <Link className="btn" href="/sentences">
+            Sentences
+          </Link>
+          <Link className="btn" href="/vocab">
+            Vocabulary
+          </Link>
           <Link className="btn" href="/practice">
             Flashcards
           </Link>
