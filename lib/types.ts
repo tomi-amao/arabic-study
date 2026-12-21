@@ -54,3 +54,27 @@ export type Unit = {
 };
 
 export type Card = Phrase & { id: string; unit: string; source: string; href: string };
+
+/** One word (or short group) of a sentence, glossed in context. */
+export type Chunk = { ar: string; tr?: string; en: string };
+
+export type Sentence = {
+  id: string;
+  en: string;
+  /** The Gulf / Saudi translation, as worked out with the teacher. */
+  ar: string;
+  tr?: string;
+  /** Spoken to a woman ("you" is feminine). */
+  female?: boolean;
+  words?: Chunk[];
+  notes?: string[];
+  /** Things worth checking against the lesson sheets. */
+  fixes?: string[];
+  tags?: string[];
+  /** Added by the learner in this browser. */
+  mine?: boolean;
+};
+
+export type VocabKind = "word" | "phrase" | "verb";
+export type VocabWord = { ar: string; tr?: string; en: string; fusha?: string; topic: string; kind?: VocabKind };
+export type VocabEntry = VocabWord & { id: string; kind: VocabKind; source: string; href?: string; mine?: boolean };
