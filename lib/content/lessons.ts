@@ -14,6 +14,7 @@ export const lessons: Lesson[] = [
     slug: "greetings",
     title: "Greetings & how are you?",
     ar: "التَّحِيّات",
+    tr: "at-taḥiyyāt",
     summary: "Saying salām, the many Saudi ways to ask how someone is, and how to answer.",
     sections: [
       {
@@ -99,6 +100,7 @@ export const lessons: Lesson[] = [
     slug: "pronouns",
     title: "Personal pronouns",
     ar: "الضَّمائِر",
+    tr: "aḍ-ḍamāʾir",
     summary: "I, you, he, she… in spoken Gulf Arabic and Fusha, with the suffix each one turns into.",
     sections: [
       {
@@ -140,6 +142,7 @@ export const lessons: Lesson[] = [
     slug: "possessive-suffixes",
     title: "Possessive suffixes",
     ar: "الضَّمائِر المُتَّصِلَة",
+    tr: "aḍ-ḍamāʾir al-muttaṣila",
     summary: "“My house, your school, her book”: possession is a short ending stuck onto the noun.",
     sections: [
       {
@@ -226,6 +229,7 @@ export const lessons: Lesson[] = [
     slug: "gendered-nouns",
     title: "Suffixes on male & female nouns",
     ar: "مُذَكَّر وَمُؤَنَّث",
+    tr: "mudhakkar wa muʾannath",
     summary: "My friend (m.) vs my friend (f.): two genders at once, the noun's and the owner's.",
     sections: [
       {
@@ -255,10 +259,10 @@ export const lessons: Lesson[] = [
         title: "The four combinations",
         cols: [tx(""), at("Owned by him"), at("Owned by her")],
         rows: [
-          ["friend is male (صديق)", "صَديقُه|ṣadīquh", "صَديقُها|ṣadīquhā"],
-          ["friend is female (صديقة)", "صَديقَتُه|ṣadīqatuh", "صَديقَتُها|ṣadīqatuhā"],
-          ["student is male (طالِب)", "طالِبُه|ṭālibuh", "طالِبُها|ṭālibuhā"],
-          ["student is female (طالِبَة)", "طالِبَتُه|ṭālibatuh", "طالِبَتُها|ṭālibatuhā"],
+          ["friend is male (صديق {{ṣadīq}})", "صَديقُه|ṣadīquh", "صَديقُها|ṣadīquhā"],
+          ["friend is female (صديقة {{ṣadīqa}})", "صَديقَتُه|ṣadīqatuh", "صَديقَتُها|ṣadīqatuhā"],
+          ["student is male (طالِب {{ṭālib}})", "طالِبُه|ṭālibuh", "طالِبُها|ṭālibuhā"],
+          ["student is female (طالِبَة {{ṭāliba}})", "طالِبَتُه|ṭālibatuh", "طالِبَتُها|ṭālibatuhā"],
         ],
       },
       {
@@ -305,6 +309,7 @@ export const lessons: Lesson[] = [
     slug: "prepositions",
     title: "Prepositions",
     ar: "حُروف الجَرّ",
+    tr: "ḥurūf al-jarr",
     summary: "In, on, from, to, with, under, behind… and where they go in a sentence.",
     sections: [
       {
@@ -347,12 +352,12 @@ export const lessons: Lesson[] = [
         kind: "phrases",
         title: "Practice sentences",
         items: [
-          { ar: "الكِتابُ فِي الحَقِيبَة", en: "The book is in the bag." },
-          { ar: "القَلَمُ عَلَى الكُرْسِي", en: "The pen is on the chair." },
-          { ar: "هِيَ تَذْهَبُ مَعِي", en: "She is going with me." },
-          { ar: "جِئْتُ مِنَ المَدْرَسَة", en: "I came from school." },
-          { ar: "هَذَا لَكَ", en: "This is for you (m.)." },
-          { ar: "هَلْ عِنْدَكِ قَلَم؟", en: "Do you (f.) have a pen?" },
+          { ar: "الكِتابُ فِي الحَقِيبَة", tr: "al-kitābu fī l-ḥaqība", en: "The book is in the bag." },
+          { ar: "القَلَمُ عَلَى الكُرْسِي", tr: "al-qalamu ʿalā l-kursī", en: "The pen is on the chair." },
+          { ar: "هِيَ تَذْهَبُ مَعِي", tr: "hiya tadhhabu maʿī", en: "She is going with me." },
+          { ar: "جِئْتُ مِنَ المَدْرَسَة", tr: "jiʾtu mina l-madrasa", en: "I came from school." },
+          { ar: "هَذَا لَكَ", tr: "hādhā laka", en: "This is for you (m.)." },
+          { ar: "هَلْ عِنْدَكِ قَلَم؟", tr: "hal ʿindaki qalam?", en: "Do you (f.) have a pen?" },
         ],
       },
       {
@@ -390,6 +395,7 @@ export const lessons: Lesson[] = [
     slug: "prepositions-with-pronouns",
     title: "With me, for you, about her",
     ar: "مَعِي · عِنْدِي · لِي · عَنِّي",
+    tr: "maʿī · ʿindī · lī · ʿannī",
     summary: "Prepositions + the possessive suffixes, including عِنْدِي, Arabic's way of saying “I have”.",
     sections: [
       {
@@ -494,6 +500,7 @@ export const lessons: Lesson[] = [
     slug: "question-words",
     title: "Question words",
     ar: "أَدَوات الاِسْتِفْهام",
+    tr: "adawāt al-istifhām",
     summary: "Who, what, where, when, why, how, how much, which: the spoken forms, with Fusha for reference.",
     sections: [
       {
@@ -553,6 +560,7 @@ export const lessons: Lesson[] = [
     slug: "time-words",
     title: "Time words & the dual",
     ar: "مُفْرَد · مُثَنّى · جَمْع",
+    tr: "mufrad · muthannā · jamʿ",
     summary: "Day, week, month, year in singular, “two of” and plural, plus yesterday, today, tomorrow.",
     sections: [
       {
@@ -634,6 +642,7 @@ export const lessons: Lesson[] = [
     slug: "days-and-times",
     title: "Days & times of day",
     ar: "أَيّام الأُسْبوع",
+    tr: "ayyām al-usbūʿ",
     summary: "Morning to night, the days of the week, and how to say “at eight in the morning”.",
     sections: [
       {
@@ -704,6 +713,7 @@ export const lessons: Lesson[] = [
     slug: "numbers-1-19",
     title: "Numbers 1–19",
     ar: "الأَرْقام",
+    tr: "al-arqām",
     summary: "Counting from one to nineteen, the Arabic digits, and the short spoken forms of the teens.",
     sections: [
       {
@@ -795,16 +805,17 @@ export const lessons: Lesson[] = [
       { ar: "سَبْعْطَعْش", tr: "sabaʿṭaʿash", en: "17 (seventeen)", fusha: "سَبْعَةَ عَشَر" },
       { ar: "ثَمانْطَعْش", tr: "thamanṭaʿash", en: "18 (eighteen)", fusha: "ثَمانِيَةَ عَشَر" },
       { ar: "تِسْعْطَعْش", tr: "tisaʿṭaʿash", en: "19 (nineteen)", fusha: "تِسْعَةَ عَشَر" },
-      { ar: "٧", en: "the digit 7" },
-      { ar: "٤", en: "the digit 4" },
-      { ar: "٦", en: "the digit 6" },
-      { ar: "٢٣", en: "23 written in Arabic digits" },
+      { ar: "٧", tr: "sabʿa", en: "the digit 7" },
+      { ar: "٤", tr: "arbaʿa", en: "the digit 4" },
+      { ar: "٦", tr: "sitta", en: "the digit 6" },
+      { ar: "٢٣", tr: "thalātha w-ʿishrīn", en: "23 written in Arabic digits" },
     ],
   },
   {
     slug: "numbers-20-1000",
     title: "Tens, hundreds & thousands",
     ar: "عِشْرين · مِيّة · أَلْف",
+    tr: "ʿishrīn · mīya · alf",
     summary: "20 to 100, hundreds up to 1000, and how to build any number like 1298.",
     sections: [
       {
@@ -922,6 +933,7 @@ export const lessons: Lesson[] = [
     slug: "how-verbs-work",
     title: "How verbs work",
     ar: "الماضي · المُضارِع · المُسْتَقْبَل · الأَمْر",
+    tr: "al-māḍi · al-muḍāriʿ · al-mustaqbal · al-amr",
     summary: "Past, present, future and command; the present-tense prefixes; قاعد for “-ing” and راح for “will”.",
     sections: [
       {
@@ -930,10 +942,10 @@ export const lessons: Lesson[] = [
         intro: "Using كتب (to write) as the model verb, “he”:",
         cols: [tx("Form"), ar("Arabic"), tr(), tx("Meaning")],
         rows: [
-          ["Past (الماضي)", "كَتَب", "katab", "he wrote"],
-          ["Present (المضارع)", "يِكْتُب", "yiktib", "he writes / is writing"],
-          ["Future (المستقبل)", "راح يِكْتُب", "raḥ yiktib", "he will write"],
-          ["Command (الأمر)", "اُكْتُب", "uktub!", "write! (to a man)"],
+          ["Past (الماضي {{al-māḍi}})", "كَتَب", "katab", "he wrote"],
+          ["Present (المضارع {{al-muḍāriʿ}})", "يِكْتُب", "yiktib", "he writes / is writing"],
+          ["Future (المستقبل {{al-mustaqbal}})", "راح يِكْتُب", "raḥ yiktib", "he will write"],
+          ["Command (الأمر {{al-amr}})", "اُكْتُب", "uktub!", "write! (to a man)"],
         ],
       },
       {
@@ -1069,6 +1081,7 @@ export const lessons: Lesson[] = [
     slug: "meals",
     title: "Meals & food",
     ar: "الوَجَبات",
+    tr: "al-wajabāt",
     summary: "Breakfast, lunch, dinner and coffee, in Gulf speech and Fusha, with sentences using سوّى.",
     sections: [
       {
@@ -1100,11 +1113,11 @@ export const lessons: Lesson[] = [
       {
         kind: "table",
         title: "Gulf ↔ Fusha time words",
-        cols: [ar("Gulf"), ar("Fusha"), tx("Meaning")],
+        cols: [at("Gulf"), at("Fusha"), tx("Meaning")],
         rows: [
-          ["بُكْرَة", "غَداً", "tomorrow"],
-          ["بَعْد بُكْرَة", "بَعْدَ غَدٍ", "the day after tomorrow"],
-          ["الأُسْبوع الجاي", "الأُسْبوع القادِم", "next week"],
+          ["بُكْرَة|bukra", "غَداً|ghadan", "tomorrow"],
+          ["بَعْد بُكْرَة|baʿd bukra", "بَعْدَ غَدٍ|baʿda ghadin", "the day after tomorrow"],
+          ["الأُسْبوع الجاي|al-usbūʿ al-jāy", "الأُسْبوع القادِم|al-usbūʿ al-qādim", "next week"],
         ],
       },
     ],

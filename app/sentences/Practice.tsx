@@ -5,6 +5,7 @@ import { arWords, compare } from "@/lib/arabic";
 import { type Results, setResult } from "@/lib/mine";
 import { shuffle } from "../components/UnitPicker";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 import { Answer, Notes, Words } from "./Breakdown";
 
 type Dir = "en" | "ar";
@@ -212,7 +213,7 @@ function Card({ s, dir, mode, onNext }: { s: Sentence; dir: Dir; mode: Mode; onN
                       .sort((a, b) => a.en.localeCompare(b.en))
                       .map((w) => (
                         <span key={w.ar} className="st-hintword">
-                          <Ar>{w.ar}</Ar> <span dir="ltr" className="small muted">{w.en}</span>
+                          <Ar>{w.ar}</Ar> <Tr>{w.tr}</Tr> <span dir="ltr" className="small muted">{w.en}</span>
                         </span>
                       ))}
                   </div>

@@ -33,3 +33,14 @@ All content is data, separate from the UI:
 - `lib/data.ts`: topic (unit) order, study path, and the flashcard deck (built from lesson `cards`, every `phrases` section, and each verb).
 
 To add a lesson: add it to `lessons.ts`, then list its slug under a unit in `lib/data.ts`.
+
+### Transliteration
+
+Every Arabic word or sentence needs a transliteration (`tr`), so the "Hide transliteration" switch has something to hide and nothing is left without one:
+
+- phrases, cards, verb forms, examples, sentences and words: a `tr` field;
+- table cells: an `at(...)` column with `"Arabic|transliteration"`, or a `tr()` column;
+- Arabic inside English text (table text cells, notes): write the transliteration as `{{like this}}`.
+
+In page code, show transliteration only with `<Tr>` (`app/components/Tr.tsx`), never a hand-written `className="tr"` or an inline style on it.
+`npm run check:translit` checks all of this, and it runs automatically before every `npm run build`, so a deploy with a missing transliteration fails with a list of what to fix.

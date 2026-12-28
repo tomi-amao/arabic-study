@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { Card } from "@/lib/types";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 import Speak from "../components/Speak";
 import { UnitPicker, type UnitOpt, readQuery, shuffle } from "../components/UnitPicker";
 
@@ -146,7 +147,7 @@ export default function Quiz({ deck, units }: { deck: Card[]; units: UnitOpt[] }
                   <span className="arside">
                     <Ar>{card.ar}</Ar>
                     <Speak text={card.ar} />
-                    {card.tr && <span className="tr" style={{ display: "block" }}>{card.tr}</span>}
+                    <Tr block>{card.tr}</Tr>
                   </span>
                 </li>
               ))}
@@ -179,7 +180,7 @@ export default function Quiz({ deck, units }: { deck: Card[]; units: UnitOpt[] }
               <>
                 <Ar className="big">{q.card.ar}</Ar>
                 <Speak text={q.card.ar} />
-                {q.card.tr && <div className="tr">{q.card.tr}</div>}
+                <Tr block>{q.card.tr}</Tr>
               </>
             ) : (
               <div className="en-big" style={{ fontSize: "1.4rem", fontWeight: 600, marginTop: 8 }}>{q.card.en}</div>
@@ -190,7 +191,7 @@ export default function Quiz({ deck, units }: { deck: Card[]; units: UnitOpt[] }
               const state = choice ? (o.id === q.card.id ? " right" : o.id === choice ? " wrong" : "") : "";
               return (
                 <button key={o.id} type="button" className={`option${state}`} disabled={!!choice} onClick={() => pick(o)}>
-                  {dir === "ar" ? <span>{o.en}</span> : <Ar>{o.ar}</Ar>}
+                  {dir === "ar" ? <span>{o.en}</span> : <span><Ar>{o.ar}</Ar> <Tr block>{o.tr}</Tr></span>}
                   <span className="kbd" aria-hidden="true">{n + 1}</span>
                 </button>
               );

@@ -3,8 +3,9 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { loadAnswers } from "./store";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 
-type Item = { id: string; title: string; ar: string; set: string; fields: string[] };
+type Item = { id: string; title: string; ar: string; tr: string; set: string; fields: string[] };
 
 export default function HomeworkList({ items }: { items: Item[] }) {
   const [done, setDone] = useState<Record<string, number>>({});
@@ -28,6 +29,7 @@ export default function HomeworkList({ items }: { items: Item[] }) {
               <div className="small muted">{h.set}</div>
               <h2 style={{ margin: "2px 0", fontSize: "1.05rem" }}>{h.title}</h2>
               <Ar>{h.ar}</Ar>
+              <Tr block>{h.tr}</Tr>
               <div className="bar" aria-hidden="true"><span style={{ width: `${(n / h.fields.length) * 100}%` }} /></div>
               <div className="small muted">
                 {n === 0 ? "Not started" : n === h.fields.length ? "All answered" : `${n} of ${h.fields.length} answered`}

@@ -5,10 +5,11 @@ import type { VocabEntry, VocabKind } from "@/lib/types";
 import { normAr, normLatin, sentenceHas } from "@/lib/arabic";
 import { type MyWord, newId, useMine } from "@/lib/mine";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 import Speak from "../components/Speak";
 import Backup from "../components/Backup";
 
-type Mini = { id: string; ar: string; en: string };
+type Mini = { id: string; ar: string; tr?: string; en: string };
 const MY = "My words";
 const KINDS: [VocabKind | "all", string][] = [
   ["all", "Everything"],
@@ -45,7 +46,7 @@ export default function Vocab({ entries, topics, sentences }: { entries: VocabEn
   );
   const all = useMemo(() => [...entries, ...mine], [entries, mine]);
   const allTopics = mine.length ? [...topics, MY] : topics;
-  const allSentences = useMemo(() => [...sentences, ...(mySentences ?? []).map(({ id, ar, en }) => ({ id, ar, en }))], [sentences, mySentences]);
+  const allSentences = useMemo(() => [...sentences, ...(mySentences ?? []).map(({ id, ar, tr, en }) => ({ id, ar, tr, en }))], [sentences, mySentences]);
 
   const shown = useMemo(() => {
     const qa = normAr(query.replace(/[؟?]/g, ""));
@@ -190,7 +191,7 @@ export default function Vocab({ entries, topics, sentences }: { entries: VocabEn
                       <Ar>{e.ar}</Ar>
                       <Speak text={e.ar.replace(/^ـ/, "")} />
                     </div>
-                    {e.tr && <div className="tr">{e.tr}</div>}
+                    <Tr block>{e.tr}</Tr>
                     {e.fusha && (
                       <div className="fusha">
                         <span className="tag">Fusha</span> <Ar>{e.fusha}</Ar>
@@ -228,6 +229,7 @@ export default function Vocab({ entries, topics, sentences }: { entries: VocabEn
                         {seen.map((s) => (
                           <li key={s.id}>
                             <Ar>{s.ar}</Ar>
+                            <Tr block>{s.tr}</Tr>
                             <div className="small muted">{s.en}</div>
                           </li>
                         ))}

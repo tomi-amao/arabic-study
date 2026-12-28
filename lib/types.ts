@@ -1,7 +1,7 @@
 // Content model. All lesson text lives in lib/content/*; the UI only renders it.
 
 /** A word or phrase worth practising. Becomes a flashcard / quiz item. */
-export type Phrase = { ar: string; tr?: string; en: string; fusha?: string };
+export type Phrase = { ar: string; tr: string; en: string; fusha?: string };
 
 /** "artr" cells hold "Arabic|transliteration" and render stacked. */
 export type ColKind = "ar" | "tr" | "text" | "artr";
@@ -18,6 +18,8 @@ export type Lesson = {
   slug: string;
   title: string;
   ar: string;
+  /** Transliteration of `ar`. */
+  tr: string;
   summary: string;
   sections: Section[];
   /** Extra cards beyond those auto-collected from "phrases" sections. */
@@ -26,11 +28,13 @@ export type Lesson = {
 
 /** Gulf form, transliteration and the Fusha (MSA) equivalent. */
 export type Row = { gulf: string; tr: string; fusha: string };
-export type Example = { gulf: string; tr?: string; fusha?: string; en: string };
+export type Example = { gulf: string; tr: string; fusha?: string; en: string };
 
 export type Verb = {
   slug: string;
   ar: string;
+  /** Transliteration of `ar` (past / present). */
+  tr: string;
   en: string;
   kind: string;
   past: Row[];
@@ -46,6 +50,7 @@ export type Unit = {
   id: string;
   title: string;
   ar: string;
+  tr: string;
   blurb: string;
   /** Colour token name from globals.css (e.g. "maroon"). */
   tone: string;

@@ -2,9 +2,10 @@
 import Link from "next/link";
 import { useProgress } from "@/lib/progress";
 import Ar from "./Ar";
+import Tr from "./Tr";
 
 type Stop = { kind: "lesson" | "verb"; title: string; ar: string; href: string };
-export type UnitCard = { id: string; title: string; ar: string; blurb: string; tone: string; stops: Stop[]; cards: string[] };
+export type UnitCard = { id: string; title: string; ar: string; tr: string; blurb: string; tone: string; stops: Stop[]; cards: string[] };
 
 const CORE_VERBS = 6; // go, see, make, read, buy, be come from lesson notes; the rest fold away
 
@@ -65,7 +66,10 @@ export default function HomeView({ units, titles, total }: { units: UnitCard[]; 
                 <h2 id={`u-${u.id}`}>
                   <span className="muted small">{n + 1}.</span> {u.title}
                 </h2>
-                <Ar>{u.ar}</Ar>
+                <span className="unit-ar">
+                  <Ar>{u.ar}</Ar>
+                  <Tr block>{u.tr}</Tr>
+                </span>
               </div>
               <p>{u.blurb}</p>
               <div className="bar" role="progressbar" aria-label={`${u.title} cards learned`} aria-valuemin={0} aria-valuemax={u.cards.length} aria-valuenow={learned}>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { deck, getLesson, lessons, unitOfLesson } from "@/lib/data";
 import Ar from "../../components/Ar";
+import Tr from "../../components/Tr";
 import MarkVisited from "../../components/MarkVisited";
 import Pager from "../../components/Pager";
 import Rich from "../../components/Rich";
@@ -32,6 +33,7 @@ export default async function LessonPage({ params }: { params: Promise<{ slug: s
         </div>
         <h1>{lesson.title}</h1>
         <Ar className="title">{lesson.ar}</Ar>
+        <Tr block>{lesson.tr}</Tr>
         <p>{lesson.summary}</p>
         {toc.length > 2 && (
           <ul className="toc" aria-label="On this page">

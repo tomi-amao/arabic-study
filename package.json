@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/check-translit.mjs",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "check:translit": "node scripts/check-translit.mjs"
   },
   "dependencies": {
     "next": "15.5.9",

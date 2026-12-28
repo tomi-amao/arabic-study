@@ -2,34 +2,42 @@
  "pronouns": [
   {
    "ar": "أنا",
+   "tr": "ana",
    "en": "I"
   },
   {
    "ar": "إنت",
+   "tr": "inta",
    "en": "you (m.)"
   },
   {
    "ar": "إنتي",
+   "tr": "inti",
    "en": "you (f.)"
   },
   {
    "ar": "هو",
+   "tr": "huwa",
    "en": "he"
   },
   {
    "ar": "هي",
+   "tr": "hiya",
    "en": "she"
   },
   {
    "ar": "إحنا",
+   "tr": "iḥna",
    "en": "we"
   },
   {
    "ar": "إنتوا",
+   "tr": "intu",
    "en": "you (pl.)"
   },
   {
    "ar": "هم",
+   "tr": "hum",
    "en": "they"
   }
  ],
@@ -37,6 +45,7 @@
   {
    "slug": "go",
    "ar": "راح / يروح",
+   "tr": "rāḥ / yarūḥ",
    "en": "to go",
    "kind": "Hollow",
    "past": [
@@ -171,6 +180,7 @@
   {
    "slug": "see",
    "ar": "شاف / يشوف",
+   "tr": "shāf / yshūf",
    "en": "to see",
    "kind": "Hollow",
    "past": [
@@ -305,6 +315,7 @@
   {
    "slug": "make",
    "ar": "سوّى / يسوّي",
+   "tr": "sawwā / ysawwi",
    "en": "to do / make",
    "kind": "Defective",
    "past": [
@@ -438,6 +449,7 @@
   {
    "slug": "read",
    "ar": "قرا / يقرا",
+   "tr": "qarā / yiqra",
    "en": "to read",
    "kind": "Defective",
    "past": [
@@ -572,6 +584,7 @@
   {
    "slug": "buy",
    "ar": "اِشْتَرى / يِشْتِري",
+   "tr": "ishtarā / yishtiri",
    "en": "to buy",
    "kind": "Defective",
    "core": true,
@@ -744,6 +757,7 @@
   {
    "slug": "be",
    "ar": "كان / يِكون",
+   "tr": "kān / ykūn",
    "en": "to be (was / were)",
    "kind": "Hollow",
    "core": true,
@@ -885,113 +899,115 @@
   {
    "slug": "write",
    "ar": "كتب / يكتب",
+   "tr": "katab / yiktub",
    "en": "to write",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "كَتَبْت",
-     "tr": "",
+     "tr": "katabt",
      "fusha": "كَتَبْتُ"
     },
     {
      "gulf": "كَتَبْت",
-     "tr": "",
+     "tr": "katabt",
      "fusha": "كَتَبْتَ"
     },
     {
      "gulf": "كَتَبْتي",
-     "tr": "",
+     "tr": "katabti",
      "fusha": "كَتَبْتِ"
     },
     {
      "gulf": "كَتَب",
-     "tr": "",
+     "tr": "katab",
      "fusha": "كَتَبَ"
     },
     {
      "gulf": "كَتَبَت",
-     "tr": "",
+     "tr": "katabat",
      "fusha": "كَتَبَتْ"
     },
     {
      "gulf": "كَتَبْنا",
-     "tr": "",
+     "tr": "katabna",
      "fusha": "كَتَبْنا"
     },
     {
      "gulf": "كَتَبْتوا",
-     "tr": "",
+     "tr": "katabtu",
      "fusha": "كَتَبْتُمْ"
     },
     {
      "gulf": "كَتَبوا",
-     "tr": "",
+     "tr": "katabu",
      "fusha": "كَتَبوا"
     }
    ],
    "pres": [
     {
      "gulf": "أَكْتُب",
-     "tr": "",
+     "tr": "aktub",
      "fusha": "أَكْتُبُ"
     },
     {
      "gulf": "تِكْتُب",
-     "tr": "",
+     "tr": "tiktub",
      "fusha": "تَكْتُبُ"
     },
     {
      "gulf": "تِكْتُبين",
-     "tr": "",
+     "tr": "tiktubīn",
      "fusha": "تَكْتُبينَ"
     },
     {
      "gulf": "يِكْتُب",
-     "tr": "",
+     "tr": "yiktub",
      "fusha": "يَكْتُبُ"
     },
     {
      "gulf": "تِكْتُب",
-     "tr": "",
+     "tr": "tiktub",
      "fusha": "تَكْتُبُ"
     },
     {
      "gulf": "نِكْتُب",
-     "tr": "",
+     "tr": "niktub",
      "fusha": "نَكْتُبُ"
     },
     {
      "gulf": "تِكْتُبون",
-     "tr": "",
+     "tr": "tiktubūn",
      "fusha": "تَكْتُبونَ"
     },
     {
      "gulf": "يِكْتُبون",
-     "tr": "",
+     "tr": "yiktubūn",
      "fusha": "يَكْتُبونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "اُكْتُبْ",
-     "tr": "",
+     "tr": "uktub",
      "fusha": "اُكْتُبْ"
     },
     {
      "gulf": "اُكْتُبي",
-     "tr": "",
+     "tr": "uktubi",
      "fusha": "اُكْتُبي"
     },
     {
      "gulf": "اُكْتُبوا",
-     "tr": "",
+     "tr": "uktubu",
      "fusha": "اُكْتُبوا"
     }
    ],
    "examples": [
     {
      "gulf": "كَتَبْت رِسالة لأَخوي",
+     "tr": "katabt risāla li-akhūy",
      "fusha": "كَتَبْتُ رِسالَةً لِأَخي",
      "en": "I wrote a letter to my brother."
     }
@@ -1001,113 +1017,115 @@
   {
    "slug": "drink",
    "ar": "شرب / يشرب",
+   "tr": "sharab / yishrab",
    "en": "to drink",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "شَرَبْت",
-     "tr": "",
+     "tr": "sharabt",
      "fusha": "شَرَبْتُ"
     },
     {
      "gulf": "شَرَبْت",
-     "tr": "",
+     "tr": "sharabt",
      "fusha": "شَرَبْتَ"
     },
     {
      "gulf": "شَرَبْتي",
-     "tr": "",
+     "tr": "sharabti",
      "fusha": "شَرَبْتِ"
     },
     {
      "gulf": "شَرَب",
-     "tr": "",
+     "tr": "sharab",
      "fusha": "شَرَبَ"
     },
     {
      "gulf": "شَرَبَت",
-     "tr": "",
+     "tr": "sharabat",
      "fusha": "شَرَبَتْ"
     },
     {
      "gulf": "شَرَبْنا",
-     "tr": "",
+     "tr": "sharabna",
      "fusha": "شَرَبْنا"
     },
     {
      "gulf": "شَرَبْتوا",
-     "tr": "",
+     "tr": "sharabtu",
      "fusha": "شَرَبْتُمْ"
     },
     {
      "gulf": "شَرَبوا",
-     "tr": "",
+     "tr": "sharabu",
      "fusha": "شَرَبوا"
     }
    ],
    "pres": [
     {
      "gulf": "أَشْرَب",
-     "tr": "",
+     "tr": "ashrab",
      "fusha": "أَشْرَبُ"
     },
     {
      "gulf": "تِشْرَب",
-     "tr": "",
+     "tr": "tishrab",
      "fusha": "تَشْرَبُ"
     },
     {
      "gulf": "تِشْرَبين",
-     "tr": "",
+     "tr": "tishrabīn",
      "fusha": "تَشْرَبينَ"
     },
     {
      "gulf": "يِشْرَب",
-     "tr": "",
+     "tr": "yishrab",
      "fusha": "يَشْرَبُ"
     },
     {
      "gulf": "تِشْرَب",
-     "tr": "",
+     "tr": "tishrab",
      "fusha": "تَشْرَبُ"
     },
     {
      "gulf": "نِشْرَب",
-     "tr": "",
+     "tr": "nishrab",
      "fusha": "نَشْرَبُ"
     },
     {
      "gulf": "تِشْرَبون",
-     "tr": "",
+     "tr": "tishrabūn",
      "fusha": "تَشْرَبونَ"
     },
     {
      "gulf": "يِشْرَبون",
-     "tr": "",
+     "tr": "yishrabūn",
      "fusha": "يَشْرَبونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "اِشْرَبْ",
-     "tr": "",
+     "tr": "ishrab",
      "fusha": "اِشْرَبْ"
     },
     {
      "gulf": "اِشْرَبي",
-     "tr": "",
+     "tr": "ishrabi",
      "fusha": "اِشْرَبي"
     },
     {
      "gulf": "اِشْرَبوا",
-     "tr": "",
+     "tr": "ishrabu",
      "fusha": "اِشْرَبوا"
     }
    ],
    "examples": [
     {
      "gulf": "تِشرَب قَهوة؟",
+     "tr": "tishrab qahwa?",
      "fusha": "هَلْ تَشْرَبُ القَهْوَةَ؟",
      "en": "Do you drink coffee?"
     }
@@ -1117,113 +1135,115 @@
   {
    "slug": "eat",
    "ar": "أكل / ياكل",
+   "tr": "akal / yākul",
    "en": "to eat",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "أَكَلْت",
-     "tr": "",
+     "tr": "akalt",
      "fusha": "أَكَلْتُ"
     },
     {
      "gulf": "أَكَلْت",
-     "tr": "",
+     "tr": "akalt",
      "fusha": "أَكَلْتَ"
     },
     {
      "gulf": "أَكَلْتي",
-     "tr": "",
+     "tr": "akalti",
      "fusha": "أَكَلْتِ"
     },
     {
      "gulf": "أَكَل",
-     "tr": "",
+     "tr": "akal",
      "fusha": "أَكَلَ"
     },
     {
      "gulf": "أَكَلَت",
-     "tr": "",
+     "tr": "akalat",
      "fusha": "أَكَلَتْ"
     },
     {
      "gulf": "أَكَلْنا",
-     "tr": "",
+     "tr": "akalna",
      "fusha": "أَكَلْنا"
     },
     {
      "gulf": "أَكَلْتوا",
-     "tr": "",
+     "tr": "akaltu",
      "fusha": "أَكَلْتُمْ"
     },
     {
      "gulf": "أَكَلوا",
-     "tr": "",
+     "tr": "akalu",
      "fusha": "أَكَلوا"
     }
    ],
    "pres": [
     {
      "gulf": "آكُل",
-     "tr": "",
+     "tr": "ākul",
      "fusha": "آكُلُ"
     },
     {
      "gulf": "تاكُل",
-     "tr": "",
+     "tr": "tākul",
      "fusha": "تَأْكُلُ"
     },
     {
      "gulf": "تاكُلين",
-     "tr": "",
+     "tr": "tākulīn",
      "fusha": "تَأْكُلينَ"
     },
     {
      "gulf": "ياكُل",
-     "tr": "",
+     "tr": "yākul",
      "fusha": "يَأْكُلُ"
     },
     {
      "gulf": "تاكُل",
-     "tr": "",
+     "tr": "tākul",
      "fusha": "تَأْكُلُ"
     },
     {
      "gulf": "ناكُل",
-     "tr": "",
+     "tr": "nākul",
      "fusha": "نَأْكُلُ"
     },
     {
      "gulf": "تاكُلون",
-     "tr": "",
+     "tr": "tākulūn",
      "fusha": "تَأْكُلونَ"
     },
     {
      "gulf": "ياكُلون",
-     "tr": "",
+     "tr": "yākulūn",
      "fusha": "يَأْكُلونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "كُل",
-     "tr": "",
+     "tr": "kul",
      "fusha": "كُلْ"
     },
     {
      "gulf": "كُلي",
-     "tr": "",
+     "tr": "kuli",
      "fusha": "كُلي"
     },
     {
      "gulf": "كُلوا",
-     "tr": "",
+     "tr": "kulu",
      "fusha": "كُلوا"
     }
    ],
    "examples": [
     {
      "gulf": "أَكَلْنا العَشا مَع بَعض",
+     "tr": "akalna el-ʿasha maʿ baʿḍ",
      "fusha": "أَكَلْنا العَشاءَ مَعاً",
      "en": "We ate dinner together."
     }
@@ -1233,113 +1253,115 @@
   {
    "slug": "take",
    "ar": "أخذ / ياخذ",
+   "tr": "akhadh / yākhudh",
    "en": "to take",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "أَخَذْت",
-     "tr": "",
+     "tr": "akhadht",
      "fusha": "أَخَذْتُ"
     },
     {
      "gulf": "أَخَذْت",
-     "tr": "",
+     "tr": "akhadht",
      "fusha": "أَخَذْتَ"
     },
     {
      "gulf": "أَخَذْتي",
-     "tr": "",
+     "tr": "akhadhti",
      "fusha": "أَخَذْتِ"
     },
     {
      "gulf": "أَخَذ",
-     "tr": "",
+     "tr": "akhadh",
      "fusha": "أَخَذَ"
     },
     {
      "gulf": "أَخَذَت",
-     "tr": "",
+     "tr": "akhadhat",
      "fusha": "أَخَذَتْ"
     },
     {
      "gulf": "أَخَذْنا",
-     "tr": "",
+     "tr": "akhadhna",
      "fusha": "أَخَذْنا"
     },
     {
      "gulf": "أَخَذْتوا",
-     "tr": "",
+     "tr": "akhadhtu",
      "fusha": "أَخَذْتُمْ"
     },
     {
      "gulf": "أَخَذوا",
-     "tr": "",
+     "tr": "akhadhu",
      "fusha": "أَخَذوا"
     }
    ],
    "pres": [
     {
      "gulf": "آخُذ",
-     "tr": "",
+     "tr": "ākhudh",
      "fusha": "آخُذُ"
     },
     {
      "gulf": "تاخُذ",
-     "tr": "",
+     "tr": "tākhudh",
      "fusha": "تَأْخُذُ"
     },
     {
      "gulf": "تاخُذين",
-     "tr": "",
+     "tr": "tākhudhīn",
      "fusha": "تَأْخُذينَ"
     },
     {
      "gulf": "ياخُذ",
-     "tr": "",
+     "tr": "yākhudh",
      "fusha": "يَأْخُذُ"
     },
     {
      "gulf": "تاخُذ",
-     "tr": "",
+     "tr": "tākhudh",
      "fusha": "تَأْخُذُ"
     },
     {
      "gulf": "ناخُذ",
-     "tr": "",
+     "tr": "nākhudh",
      "fusha": "نَأْخُذُ"
     },
     {
      "gulf": "تاخُذون",
-     "tr": "",
+     "tr": "tākhudhūn",
      "fusha": "تَأْخُذونَ"
     },
     {
      "gulf": "ياخُذون",
-     "tr": "",
+     "tr": "yākhudhūn",
      "fusha": "يَأْخُذونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "خُذ",
-     "tr": "",
+     "tr": "khudh",
      "fusha": "خُذْ"
     },
     {
      "gulf": "خُذي",
-     "tr": "",
+     "tr": "khudhi",
      "fusha": "خُذي"
     },
     {
      "gulf": "خُذوا",
-     "tr": "",
+     "tr": "khudhu",
      "fusha": "خُذوا"
     }
    ],
    "examples": [
     {
      "gulf": "خُذ هذا الكِتاب",
+     "tr": "khudh hādha el-kitāb",
      "fusha": "خُذْ هذا الكِتابَ",
      "en": "Take this book."
     }
@@ -1349,113 +1371,115 @@
   {
    "slug": "say",
    "ar": "قال / يقول",
+   "tr": "qāl / yiqūl",
    "en": "to say",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "قِلْت",
-     "tr": "",
+     "tr": "qilt",
      "fusha": "قُلْتُ"
     },
     {
      "gulf": "قِلْت",
-     "tr": "",
+     "tr": "qilt",
      "fusha": "قُلْتَ"
     },
     {
      "gulf": "قِلْتي",
-     "tr": "",
+     "tr": "qilti",
      "fusha": "قُلْتِ"
     },
     {
      "gulf": "قال",
-     "tr": "",
+     "tr": "qāl",
      "fusha": "قالَ"
     },
     {
      "gulf": "قالَت",
-     "tr": "",
+     "tr": "qālat",
      "fusha": "قالَتْ"
     },
     {
      "gulf": "قِلْنا",
-     "tr": "",
+     "tr": "qilna",
      "fusha": "قُلْنا"
     },
     {
      "gulf": "قِلْتوا",
-     "tr": "",
+     "tr": "qiltu",
      "fusha": "قُلْتُمْ"
     },
     {
      "gulf": "قالوا",
-     "tr": "",
+     "tr": "qālu",
      "fusha": "قالوا"
     }
    ],
    "pres": [
     {
      "gulf": "أَقول",
-     "tr": "",
+     "tr": "aqūl",
      "fusha": "أَقولُ"
     },
     {
      "gulf": "تِقول",
-     "tr": "",
+     "tr": "tiqūl",
      "fusha": "تَقولُ"
     },
     {
      "gulf": "تِقولين",
-     "tr": "",
+     "tr": "tiqūlīn",
      "fusha": "تَقولينَ"
     },
     {
      "gulf": "يِقول",
-     "tr": "",
+     "tr": "yiqūl",
      "fusha": "يَقولُ"
     },
     {
      "gulf": "تِقول",
-     "tr": "",
+     "tr": "tiqūl",
      "fusha": "تَقولُ"
     },
     {
      "gulf": "نِقول",
-     "tr": "",
+     "tr": "niqūl",
      "fusha": "نَقولُ"
     },
     {
      "gulf": "تِقولون",
-     "tr": "",
+     "tr": "tiqūlūn",
      "fusha": "تَقولونَ"
     },
     {
      "gulf": "يِقولون",
-     "tr": "",
+     "tr": "yiqūlūn",
      "fusha": "يَقولونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "قول",
-     "tr": "",
+     "tr": "qūl",
      "fusha": "قُلْ"
     },
     {
      "gulf": "قولي",
-     "tr": "",
+     "tr": "qūli",
      "fusha": "قولي"
     },
     {
      "gulf": "قولوا",
-     "tr": "",
+     "tr": "qūlu",
      "fusha": "قولوا"
     }
    ],
    "examples": [
     {
      "gulf": "قال إِنَّه راح البَيت",
+     "tr": "qāl innah rāḥ el-bayt",
      "fusha": "قالَ إِنَّهُ ذَهَبَ إِلى البَيْتِ",
      "en": "He said he went home."
     }
@@ -1465,113 +1489,115 @@
   {
    "slug": "sleep",
    "ar": "نام / ينام",
+   "tr": "nām / yinām",
    "en": "to sleep",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "نِمْت",
-     "tr": "",
+     "tr": "nimt",
      "fusha": "نِمْتُ"
     },
     {
      "gulf": "نِمْت",
-     "tr": "",
+     "tr": "nimt",
      "fusha": "نِمْتَ"
     },
     {
      "gulf": "نِمْتي",
-     "tr": "",
+     "tr": "nimti",
      "fusha": "نِمْتِ"
     },
     {
      "gulf": "نام",
-     "tr": "",
+     "tr": "nām",
      "fusha": "نامَ"
     },
     {
      "gulf": "نامَت",
-     "tr": "",
+     "tr": "nāmat",
      "fusha": "نامَتْ"
     },
     {
      "gulf": "نِمْنا",
-     "tr": "",
+     "tr": "nimna",
      "fusha": "نِمْنا"
     },
     {
      "gulf": "نِمْتوا",
-     "tr": "",
+     "tr": "nimtu",
      "fusha": "نِمْتُمْ"
     },
     {
      "gulf": "ناموا",
-     "tr": "",
+     "tr": "nāmu",
      "fusha": "ناموا"
     }
    ],
    "pres": [
     {
      "gulf": "أَنام",
-     "tr": "",
+     "tr": "anām",
      "fusha": "أَنامُ"
     },
     {
      "gulf": "تِنام",
-     "tr": "",
+     "tr": "tinām",
      "fusha": "تَنامُ"
     },
     {
      "gulf": "تِنامين",
-     "tr": "",
+     "tr": "tināmīn",
      "fusha": "تَنامينَ"
     },
     {
      "gulf": "يِنام",
-     "tr": "",
+     "tr": "yinām",
      "fusha": "يَنامُ"
     },
     {
      "gulf": "تِنام",
-     "tr": "",
+     "tr": "tinām",
      "fusha": "تَنامُ"
     },
     {
      "gulf": "نِنام",
-     "tr": "",
+     "tr": "ninām",
      "fusha": "نَنامُ"
     },
     {
      "gulf": "تِنامون",
-     "tr": "",
+     "tr": "tināmūn",
      "fusha": "تَنامونَ"
     },
     {
      "gulf": "يِنامون",
-     "tr": "",
+     "tr": "yināmūn",
      "fusha": "يَنامونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "نام",
-     "tr": "",
+     "tr": "nām",
      "fusha": "نَمْ"
     },
     {
      "gulf": "نامي",
-     "tr": "",
+     "tr": "nāmi",
      "fusha": "نامي"
     },
     {
      "gulf": "ناموا",
-     "tr": "",
+     "tr": "nāmu",
      "fusha": "ناموا"
     }
    ],
    "examples": [
     {
      "gulf": "نِمْت مُتَأَخِّر أَمس",
+     "tr": "nimt mutaʾakhkhir ams",
      "fusha": "نِمْتُ مُتَأَخِّراً أَمْسِ",
      "en": "I slept late yesterday."
     }
@@ -1581,113 +1607,115 @@
   {
    "slug": "come",
    "ar": "جا / يجي",
+   "tr": "jā / yijī",
    "en": "to come",
    "kind": "Common",
    "core": false,
    "past": [
     {
      "gulf": "جِيت",
-     "tr": "",
+     "tr": "jīt",
      "fusha": "جِئْتُ"
     },
     {
      "gulf": "جِيت",
-     "tr": "",
+     "tr": "jīt",
      "fusha": "جِئْتَ"
     },
     {
      "gulf": "جِيتي",
-     "tr": "",
+     "tr": "jīti",
      "fusha": "جِئْتِ"
     },
     {
      "gulf": "جا",
-     "tr": "",
+     "tr": "jā",
      "fusha": "جاءَ"
     },
     {
      "gulf": "جات",
-     "tr": "",
+     "tr": "jāt",
      "fusha": "جاءَتْ"
     },
     {
      "gulf": "جِينا",
-     "tr": "",
+     "tr": "jīna",
      "fusha": "جِئْنا"
     },
     {
      "gulf": "جِيتوا",
-     "tr": "",
+     "tr": "jītu",
      "fusha": "جِئْتُمْ"
     },
     {
      "gulf": "جوا",
-     "tr": "",
+     "tr": "jaw",
      "fusha": "جاؤوا"
     }
    ],
    "pres": [
     {
      "gulf": "أَجي",
-     "tr": "",
+     "tr": "ajī",
      "fusha": "آتي"
     },
     {
      "gulf": "تِجي",
-     "tr": "",
+     "tr": "tijī",
      "fusha": "تَأْتي"
     },
     {
      "gulf": "تِجين",
-     "tr": "",
+     "tr": "tijīn",
      "fusha": "تَأْتينَ"
     },
     {
      "gulf": "يِجي",
-     "tr": "",
+     "tr": "yijī",
      "fusha": "يَأْتي"
     },
     {
      "gulf": "تِجي",
-     "tr": "",
+     "tr": "tijī",
      "fusha": "تَأْتي"
     },
     {
      "gulf": "نِجي",
-     "tr": "",
+     "tr": "nijī",
      "fusha": "نَأْتي"
     },
     {
      "gulf": "تِجون",
-     "tr": "",
+     "tr": "tijūn",
      "fusha": "تَأْتونَ"
     },
     {
      "gulf": "يِجون",
-     "tr": "",
+     "tr": "yijūn",
      "fusha": "يَأْتونَ"
     }
    ],
    "cmd": [
     {
      "gulf": "تَعال",
-     "tr": "",
+     "tr": "taʿāl",
      "fusha": "تَعالَ"
     },
     {
      "gulf": "تَعالي",
-     "tr": "",
+     "tr": "taʿāli",
      "fusha": "تَعالَيْ"
     },
     {
      "gulf": "تَعالوا",
-     "tr": "",
+     "tr": "taʿālu",
      "fusha": "تَعالَوْا"
     }
    ],
    "examples": [
     {
      "gulf": "جِيت بَدري اليَوم",
+     "tr": "jīt badri el-yōm",
      "fusha": "جِئْتُ مُبَكِّراً اليَوْمَ",
      "en": "I came early today."
     }
@@ -1697,6 +1725,7 @@
   {
    "slug": "watch",
    "ar": "تِفَرَّج / يِتْفَرَّج",
+   "tr": "tfarraj / yitfarraj",
    "en": "to watch",
    "kind": "Common",
    "core": false,
@@ -1823,6 +1852,7 @@
   {
    "slug": "play",
    "ar": "لِعِب / يِلْعَب",
+   "tr": "liʿib / yilʿab",
    "en": "to play",
    "kind": "Common",
    "core": false,
@@ -1949,6 +1979,7 @@
   {
    "slug": "walk",
    "ar": "مِشَى / يِمْشي",
+   "tr": "misha / yimshi",
    "en": "to walk / leave",
    "kind": "Defective",
    "core": false,
@@ -2076,6 +2107,7 @@
   {
    "slug": "call",
    "ar": "دَقّ / يِدِقّ",
+   "tr": "dagg / ydigg",
    "en": "to call (phone)",
    "kind": "Doubled",
    "core": false,
@@ -2203,6 +2235,7 @@
   {
    "slug": "hear",
    "ar": "سِمِع / يِسْمَع",
+   "tr": "simiʿ / yismaʿ",
    "en": "to hear / listen",
    "kind": "Common",
    "core": false,

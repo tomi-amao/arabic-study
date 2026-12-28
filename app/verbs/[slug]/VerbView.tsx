@@ -3,13 +3,14 @@ import { useState } from "react";
 import Ar from "../../components/Ar";
 import Rich from "../../components/Rich";
 import Speak from "../../components/Speak";
+import Tr from "../../components/Tr";
 import type { Row, Verb } from "@/lib/types";
 
 type Mode = "both" | "gulf" | "fusha";
 const MODES: [Mode, string][] = [["both", "Gulf + Fusha"], ["gulf", "Gulf only"], ["fusha", "Fusha only"]];
 const CMD = ["to a man", "to a woman", "to several people"];
 
-type Pron = { ar: string; en: string }[];
+type Pron = { ar: string; tr: string; en: string }[];
 
 function Table({ id, title, rows, cmd, mode, pronouns }: { id: string; title: string; rows: Row[]; cmd?: boolean; mode: Mode; pronouns: Pron }) {
   return (
@@ -35,7 +36,8 @@ function Table({ id, title, rows, cmd, mode, pronouns }: { id: string; title: st
                   ) : (
                     <>
                       <Ar>{pronouns[i].ar}</Ar>
-                      <span className="tr">{pronouns[i].en}</span>
+                      <Tr block>{pronouns[i].tr}</Tr>
+                      <span className="gloss">{pronouns[i].en}</span>
                     </>
                   )}
                 </td>
@@ -43,7 +45,7 @@ function Table({ id, title, rows, cmd, mode, pronouns }: { id: string; title: st
                   <td className="g">
                     <Ar>{r.gulf}</Ar>
                     <Speak text={r.gulf} />
-                    {r.tr && <span className="tr" style={{ display: "block" }}>{r.tr}</span>}
+                    <Tr block>{r.tr}</Tr>
                   </td>
                 )}
                 {mode !== "gulf" && (
@@ -75,6 +77,7 @@ export default function VerbView({ verb, pronouns }: { verb: Verb; pronouns: Pro
         <h1>
           {verb.en[0].toUpperCase() + verb.en.slice(1)} <Ar className="title">{verb.ar}</Ar>
         </h1>
+        <Tr block>{verb.tr}</Tr>
         <p>
           {verb.kind === "Common" ? "Everyday verb" : `${verb.kind} verb`}. Gulf / Saudi forms with the Fusha (MSA) equivalent.
         </p>
@@ -128,7 +131,7 @@ export default function VerbView({ verb, pronouns }: { verb: Verb; pronouns: Pro
                     <>
                       <Ar>{e.gulf}</Ar>
                       <Speak text={e.gulf} />
-                      {e.tr && <span className="tr" style={{ display: "block" }}>{e.tr}</span>}
+                      <Tr block>{e.tr}</Tr>
                     </>
                   )}
                   {e.fusha && mode !== "gulf" && (

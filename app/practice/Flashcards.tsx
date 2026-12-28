@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Card } from "@/lib/types";
 import { setKnown, useProgress } from "@/lib/progress";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 import Speak from "../components/Speak";
 import { UnitPicker, type UnitOpt, readQuery, shuffle } from "../components/UnitPicker";
 
@@ -231,7 +232,7 @@ function ArSide({ c }: { c: Card }) {
         <Ar className="big">{c.ar}</Ar>
         <Speak text={c.ar} />
       </span>
-      {c.tr && <span className="tr">{c.tr}</span>}
+      <Tr>{c.tr}</Tr>
     </>
   );
 }
