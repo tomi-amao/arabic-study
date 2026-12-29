@@ -47,6 +47,11 @@ export const units: Unit[] = [
     verbs: verbs.map((v) => v.slug),
   },
   {
+    id: "conversation", title: "Conversation", ar: "المُحادَثَة", tr: "al-muḥādatha", tone: "cyan",
+    blurb: "Everyday chats from your lessons: plans, free time, the gym.",
+    lessons: ["holiday-and-gym"],
+  },
+  {
     id: "vocab", title: "Everyday words", ar: "مفردات", tr: "mufradāt", tone: "amber",
     blurb: "Meals, food, and spoken vs written forms.",
     lessons: ["meals"],
