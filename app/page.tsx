@@ -6,6 +6,7 @@ export default function Home() {
     id: u.id,
     title: u.title,
     ar: u.ar,
+    tr: u.tr,
     blurb: u.blurb,
     tone: u.tone,
     stops: path.filter((p) => p.unit.id === u.id).map(({ kind, title, ar, href }) => ({ kind, title, ar, href })),

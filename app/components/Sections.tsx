@@ -2,6 +2,7 @@ import type { Col, Section } from "@/lib/types";
 import Ar from "./Ar";
 import Rich from "./Rich";
 import Speak from "./Speak";
+import Tr from "./Tr";
 
 export const sectionId = (title: string) =>
   title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
@@ -22,14 +23,14 @@ function Cell({ col, value }: { col: Col; value: string }) {
       return (
         <td className="c-artr">
           <Ar>{a}</Ar>
-          {t && <span className="tr">{t}</span>}
+          <Tr>{t}</Tr>
         </td>
       );
     }
     case "tr":
       return (
         <td>
-          <span className="tr">{value}</span>
+          <Tr>{value}</Tr>
         </td>
       );
     default:
@@ -109,7 +110,7 @@ export function SectionView({ s }: { s: Section }) {
               <span className="arside">
                 <Ar>{p.ar}</Ar>
                 <Speak text={p.ar} />
-                {p.tr && <span className="tr" style={{ display: "block" }}>{p.tr}</span>}
+                <Tr block>{p.tr}</Tr>
                 {p.fusha && (
                   <span className="fusha" style={{ display: "block" }}>
                     <span className="tag">Fusha</span>
@@ -126,7 +127,7 @@ export function SectionView({ s }: { s: Section }) {
           {s.items.map((d) => (
             <div className="day" key={d.ar}>
               <Ar>{d.ar}</Ar>
-              <span className="tr">{d.tr}</span>
+              <Tr>{d.tr}</Tr>
               <div className="small">
                 {d.en} <Speak text={d.ar} />
               </div>

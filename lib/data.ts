@@ -5,49 +5,49 @@ import type { Card, Lesson, Unit, Verb } from "./types";
 export type { Card, Lesson, Unit, Verb } from "./types";
 export type { Row } from "./types";
 
-export const pronouns = verbData.pronouns as { ar: string; en: string }[];
+export const pronouns = verbData.pronouns as { ar: string; tr: string; en: string }[];
 export const verbs = verbData.verbs as Verb[];
 export { lessons };
 
 export const units: Unit[] = [
   {
-    id: "greetings", title: "Greetings", ar: "التحيات", tone: "indigo",
+    id: "greetings", title: "Greetings", ar: "التحيات", tr: "at-taḥiyyāt", tone: "indigo",
     blurb: "Salām, asking how someone is, and how to answer.",
     lessons: ["greetings"],
   },
   {
-    id: "pronouns", title: "Pronouns & possession", ar: "الضمائر", tone: "maroon",
+    id: "pronouns", title: "Pronouns & possession", ar: "الضمائر", tr: "aḍ-ḍamāʾir", tone: "maroon",
     blurb: "I, you, he… and how to say my, your, his.",
     lessons: ["pronouns", "possessive-suffixes", "gendered-nouns"],
   },
   {
-    id: "prepositions", title: "Prepositions", ar: "حروف الجر", tone: "teal",
+    id: "prepositions", title: "Prepositions", ar: "حروف الجر", tr: "ḥurūf al-jarr", tone: "teal",
     blurb: "In, on, with, for, about, and “I have”.",
     lessons: ["prepositions", "prepositions-with-pronouns"],
   },
   {
-    id: "questions", title: "Asking questions", ar: "الأسئلة", tone: "purple",
+    id: "questions", title: "Asking questions", ar: "الأسئلة", tr: "al-asʾila", tone: "purple",
     blurb: "Who, what, where, when, why, how.",
     lessons: ["question-words"],
   },
   {
-    id: "time", title: "Time", ar: "الوقت", tone: "blue",
+    id: "time", title: "Time", ar: "الوقت", tr: "al-waqt", tone: "blue",
     blurb: "Days, weeks, the dual, parts of the day.",
     lessons: ["time-words", "days-and-times"],
   },
   {
-    id: "numbers", title: "Numbers", ar: "الأرقام", tone: "rose",
+    id: "numbers", title: "Numbers", ar: "الأرقام", tr: "al-arqām", tone: "rose",
     blurb: "Counting 1 to 1000, Arabic digits, building big numbers.",
     lessons: ["numbers-1-19", "numbers-20-1000"],
   },
   {
-    id: "verbs", title: "Verbs", ar: "الأفعال", tone: "green",
+    id: "verbs", title: "Verbs", ar: "الأفعال", tr: "al-afʿāl", tone: "green",
     blurb: "Past, present, future, command, verb by verb.",
     lessons: ["how-verbs-work"],
     verbs: verbs.map((v) => v.slug),
   },
   {
-    id: "vocab", title: "Everyday words", ar: "مفردات", tone: "amber",
+    id: "vocab", title: "Everyday words", ar: "مفردات", tr: "mufradāt", tone: "amber",
     blurb: "Meals, food, and spoken vs written forms.",
     lessons: ["meals"],
   },
@@ -85,10 +85,10 @@ function verbCards(v: Verb): Card[] {
   const href = `/verbs/${v.slug}`;
   const base = { unit: "verbs", source: `${v.en} (${v.ar})`, href };
   const cards: Card[] = [
-    { ...base, id: `${v.slug}|head`, ar: v.ar, en: v.en, fusha: v.past[3].fusha },
-    { ...base, id: `${v.slug}|past-1`, ar: v.past[0].gulf, tr: v.past[0].tr || undefined, en: `I ${pastEn(v)} (past)`, fusha: v.past[0].fusha },
-    { ...base, id: `${v.slug}|pres-1`, ar: v.pres[0].gulf, tr: v.pres[0].tr || undefined, en: `I ${PRES[v.slug] ?? v.en.replace(/^to /, "")} (present)`, fusha: v.pres[0].fusha },
-    { ...base, id: `${v.slug}|cmd-m`, ar: v.cmd[0].gulf, tr: v.cmd[0].tr || undefined, en: `${cap(CMD[v.slug] ?? v.en.replace(/^to /, ""))}! (to a man)`, fusha: v.cmd[0].fusha },
+    { ...base, id: `${v.slug}|head`, ar: v.ar, tr: v.tr, en: v.en, fusha: v.past[3].fusha },
+    { ...base, id: `${v.slug}|past-1`, ar: v.past[0].gulf, tr: v.past[0].tr, en: `I ${pastEn(v)} (past)`, fusha: v.past[0].fusha },
+    { ...base, id: `${v.slug}|pres-1`, ar: v.pres[0].gulf, tr: v.pres[0].tr, en: `I ${PRES[v.slug] ?? v.en.replace(/^to /, "")} (present)`, fusha: v.pres[0].fusha },
+    { ...base, id: `${v.slug}|cmd-m`, ar: v.cmd[0].gulf, tr: v.cmd[0].tr, en: `${cap(CMD[v.slug] ?? v.en.replace(/^to /, ""))}! (to a man)`, fusha: v.cmd[0].fusha },
     ...v.examples.map((e, i) => ({ ...base, id: `${v.slug}|ex-${i}`, ar: e.gulf, tr: e.tr, en: e.en, fusha: e.fusha })),
   ];
   return cards;

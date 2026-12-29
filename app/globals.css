@@ -40,7 +40,12 @@ h2 { font-size: 1.2rem; margin: 2rem 0 .6rem; }
 
 .ar { font-family: "Noto Naskh Arabic", "Geeza Pro", serif; direction: rtl; unicode-bidi: isolate; font-size: 1.15em; line-height: 1.7; }
 .tr { font-size: .8rem; font-style: italic; color: var(--muted); }
-html.hide-tr .tr { display: none; }
+/* !important so no layout rule or inline style can bring transliteration back while hidden. */
+.tr-block { display: block; }
+.ar .tr { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .8rem; }
+.hw-example .tr-block, .hw-tense .tr { text-align: right; }
+html.hide-tr .tr { display: none !important; }
+.gloss { font-size: .8rem; color: var(--muted); }
 .muted { color: var(--muted); }
 .small { font-size: .875rem; }
 .f { color: var(--fus); }
@@ -91,6 +96,7 @@ button { font: inherit; color: inherit; }
 .unit-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .unit-head h2 { margin: 0; font-size: 1.05rem; }
 .unit-head .ar { color: var(--tone); }
+.unit-ar { text-align: end; flex: none; }
 .unit p { margin: 4px 0 8px; font-size: .875rem; color: var(--muted); }
 .unit ol { list-style: none; margin: 0; padding: 0; }
 .unit li a { display: flex; align-items: center; gap: 10px; padding: 8px 6px; margin: 0 -6px; border-radius: 8px; text-decoration: none; color: var(--ink); }
@@ -157,7 +163,7 @@ tr.hl td { background: var(--fix-soft); }
 .verb-tables td .ar { font-size: 1.25rem; }
 .verb-tables td.g .ar { color: var(--tone); }
 .pron .ar { font-size: 1.05rem; }
-.pron .tr { display: block; }
+.pron .gloss { display: block; }
 .toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0 0; }
 
 /* ── Practice ── */
@@ -243,7 +249,8 @@ details summary { cursor: pointer; list-style-position: inside; }
   .print-only { display: block; }
   span.print-only { display: inline-block; }
   .wrap { max-width: none; padding: 0; }
-  html.hide-tr .tr { display: inline; }
+  html.hide-tr .tr:not(.no-print) { display: inline !important; }
+  html.hide-tr .tr.tr-block:not(.no-print) { display: block !important; }
   .hw-head { border-bottom: 2px solid #000; }
   .hw-head h1 { font-size: 14pt; }
   h2 { font-size: 12pt; margin: 14pt 0 6pt; break-after: avoid; }

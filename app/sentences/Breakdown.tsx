@@ -1,5 +1,6 @@
 import type { Sentence } from "@/lib/types";
 import Ar from "../components/Ar";
+import Tr from "../components/Tr";
 import Rich from "../components/Rich";
 import Speak from "../components/Speak";
 
@@ -11,7 +12,7 @@ export function Answer({ s, big = false }: { s: Pick<Sentence, "ar" | "tr">; big
         <Ar className={big ? "st-ar big" : "st-ar"}>{s.ar}</Ar>
         <Speak text={s.ar} label="Read the sentence aloud" />
       </div>
-      {s.tr && <div className="tr">{s.tr}</div>}
+      <Tr block>{s.tr}</Tr>
     </div>
   );
 }
@@ -24,7 +25,7 @@ export function Words({ s }: { s: Pick<Sentence, "words"> }) {
       {s.words.map((w, i) => (
         <li key={i}>
           <Ar>{w.ar}</Ar>
-          {w.tr && <span className="tr" dir="ltr">{w.tr}</span>}
+          <Tr>{w.tr}</Tr>
           <span className="st-gloss" dir="ltr">{w.en}</span>
         </li>
       ))}

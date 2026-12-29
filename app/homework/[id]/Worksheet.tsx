@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { CONJ_ROWS, TENSE_EN, fieldIds, type Homework } from "@/lib/content/homework";
+import { CONJ_ROWS, PRONOUN_TR, TENSE_EN, TENSE_TR, fieldIds, type Homework } from "@/lib/content/homework";
 import Ar from "../../components/Ar";
+import Tr from "../../components/Tr";
 import { loadAnswers, saveAnswers } from "../store";
 
 type Status = "idle" | "saved" | "unsaved";
@@ -73,6 +74,7 @@ export default function Worksheet({ hw }: { hw: Homework }) {
 
       <header className="lesson-head hw-head">
         <Ar className="title hw-title-ar">{hw.ar}</Ar>
+        <Tr block className="no-print">{hw.tr}</Tr>
         <h1>{hw.title}</h1>
         <div className="hw-meta">
           <label className="no-print">
@@ -119,12 +121,13 @@ export default function Worksheet({ hw }: { hw: Homework }) {
 
       <aside className="callout hw-example" aria-label="Worked example">
         <h3>
-          Example: <Ar>{hw.example.verb}</Ar>
+          Example: <Ar>{hw.example.verb}</Ar> <Tr className="no-print">{hw.example.tr}</Tr>
         </h3>
         <div dir="rtl" lang="ar" className="ar">
           {hw.example.lines.map((l) => (
             <div key={l.tense}>
               <strong>{l.tense}:</strong> {l.text}
+              <Tr block className="no-print">{l.tr}</Tr>
             </div>
           ))}
         </div>
@@ -134,6 +137,7 @@ export default function Worksheet({ hw }: { hw: Homework }) {
         <h2>{hw.conj.title}</h2>
         <p className="intro">
           <Ar>{hw.conj.ar}</Ar>
+          <Tr block className="no-print">{hw.conj.tr}</Tr>
         </p>
         <ol className="hw-verbs">
           {hw.conj.verbs.map((v, i) => (
@@ -141,6 +145,7 @@ export default function Worksheet({ hw }: { hw: Homework }) {
               <div className="hw-verb-head">
                 <span className="hw-num">{i + 1}</span>
                 <Ar className="hw-verb-ar">{v.ar}</Ar>
+                <Tr className="no-print">{v.tr}</Tr>
                 <span className="muted">{v.en}</span>
                 {v.slug && (
                   <Link href={`/verbs/${v.slug}`} target="_blank" className="small no-print hw-lookup">
@@ -153,14 +158,17 @@ export default function Worksheet({ hw }: { hw: Homework }) {
                   <div className="hw-row" key={r.key}>
                     <div className="hw-tense">
                       <span className="ar">{r.ar}</span>
-                      <span className="tr" dir="ltr">{r.label}</span>
+                      <Tr block className="no-print">{r.tr}</Tr>
+                      <span className="gloss" dir="ltr">{r.label}</span>
                     </div>
                     <div className="hw-cells">
                       {r.persons.map((p, j) => {
                         const id = `c${i}-${r.key}-${j}`;
                         return (
                           <label className="hw-cell" key={id}>
-                            <span className="hw-person ar">{p}</span>
+                            <span className="hw-person">
+                              <span className="ar">{p}</span> <Tr className="no-print">{PRONOUN_TR[p]}</Tr>
+                            </span>
                             <Field id={id} value={answers[id]} onChange={set} label={`${v.en}, ${r.label.toLowerCase()}, ${p}`} />
                           </label>
                         );
@@ -178,6 +186,7 @@ export default function Worksheet({ hw }: { hw: Homework }) {
         <h2>{hw.translate.title}</h2>
         <p className="intro">
           <Ar>{hw.translate.ar}</Ar>
+          <Tr block className="no-print">{hw.translate.tr}</Tr>
         </p>
         <ol className="hw-list">
           {hw.translate.items.map((t) => (
@@ -196,15 +205,16 @@ export default function Worksheet({ hw }: { hw: Homework }) {
         <h2>{hw.build.title}</h2>
         <p className="intro">
           <Ar>{hw.build.ar}</Ar>
+          <Tr block className="no-print">{hw.build.tr}</Tr>
         </p>
         <ol className="hw-list">
           {hw.build.items.map((b) => (
             <li key={b.id}>
               <label htmlFor={b.id} className="hw-q hw-given" dir="rtl" lang="ar">
-                <span><span className="muted">الفعل:</span> <span className="ar">{b.verb}</span></span>
-                <span><span className="muted">الضمير:</span> <span className="ar">{b.pronoun}</span></span>
-                <span><span className="muted">الزمن:</span> <span className="ar">{b.tense}</span></span>
-                <span className="tr no-print" dir="ltr">({TENSE_EN[b.tense]})</span>
+                <span><span className="muted">الفعل:</span> <span className="ar">{b.verb}</span> <Tr className="no-print">{hw.conj.verbs.find((v) => v.ar === b.verb)?.tr}</Tr></span>
+                <span><span className="muted">الضمير:</span> <span className="ar">{b.pronoun}</span> <Tr className="no-print">{PRONOUN_TR[b.pronoun]}</Tr></span>
+                <span><span className="muted">الزمن:</span> <span className="ar">{b.tense}</span> <Tr className="no-print">{TENSE_TR[b.tense]}</Tr></span>
+                <span className="gloss no-print" dir="ltr">({TENSE_EN[b.tense]})</span>
               </label>
               <Field id={b.id} value={answers[b.id]} onChange={set} long />
             </li>
