@@ -87,6 +87,9 @@ export const extraVocab: VocabWord[] = [
   // Little words
   { ar: "و", tr: "w / wa", en: "and", topic: link },
   { ar: "لَكِن", tr: "lākin", en: "but", fusha: "لَكِنَّ", topic: link },
+  { ar: "بَس", tr: "bas", en: "but / only", topic: link },
+  { ar: "هذا / هذي", tr: "hādha / hādhi", en: "this (m. / f.)", fusha: "هذا / هذِهِ", topic: link },
+  { ar: "هِناك", tr: "hnāk", en: "there", fusha: "هُناكَ", topic: link },
   { ar: "أَو", tr: "aw", en: "or", topic: link },
   { ar: "وَلّا", tr: "walla", en: "or (in a question)", fusha: "أَمْ", topic: link },
   { ar: "ما", tr: "mā", en: "not (before a verb)", topic: link },

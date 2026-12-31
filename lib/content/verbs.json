@@ -897,6 +897,175 @@
    ]
   },
   {
+   "slug": "sit",
+   "ar": "قعد / يقعد",
+   "tr": "qaʿad / yaqʿud",
+   "en": "to sit / stay",
+   "kind": "Regular",
+   "core": true,
+   "past": [
+    {
+     "gulf": "قَعَدْت",
+     "tr": "qaʿadt",
+     "fusha": "قَعَدْتُ"
+    },
+    {
+     "gulf": "قَعَدْت",
+     "tr": "qaʿadt",
+     "fusha": "قَعَدْتَ"
+    },
+    {
+     "gulf": "قَعَدْتي",
+     "tr": "qaʿadti",
+     "fusha": "قَعَدْتِ"
+    },
+    {
+     "gulf": "قَعَد",
+     "tr": "qaʿad",
+     "fusha": "قَعَدَ"
+    },
+    {
+     "gulf": "قَعَدَت",
+     "tr": "qaʿadat",
+     "fusha": "قَعَدَتْ"
+    },
+    {
+     "gulf": "قَعَدْنا",
+     "tr": "qaʿadna",
+     "fusha": "قَعَدْنا"
+    },
+    {
+     "gulf": "قَعَدْتوا",
+     "tr": "qaʿadtu",
+     "fusha": "قَعَدْتُمْ"
+    },
+    {
+     "gulf": "قَعَدوا",
+     "tr": "qaʿadu",
+     "fusha": "قَعَدوا"
+    }
+   ],
+   "pres": [
+    {
+     "gulf": "أَقْعُد",
+     "tr": "aqʿud",
+     "fusha": "أَقْعُدُ"
+    },
+    {
+     "gulf": "تَقْعُد",
+     "tr": "taqʿud",
+     "fusha": "تَقْعُدُ"
+    },
+    {
+     "gulf": "تَقْعُدين",
+     "tr": "taqʿudīn",
+     "fusha": "تَقْعُدينَ"
+    },
+    {
+     "gulf": "يَقْعُد",
+     "tr": "yaqʿud",
+     "fusha": "يَقْعُدُ"
+    },
+    {
+     "gulf": "تَقْعُد",
+     "tr": "taqʿud",
+     "fusha": "تَقْعُدُ"
+    },
+    {
+     "gulf": "نَقْعُد",
+     "tr": "naqʿud",
+     "fusha": "نَقْعُدُ"
+    },
+    {
+     "gulf": "تَقْعُدون",
+     "tr": "taqʿudūn",
+     "fusha": "تَقْعُدونَ"
+    },
+    {
+     "gulf": "يَقْعُدون",
+     "tr": "yaqʿudūn",
+     "fusha": "يَقْعُدونَ"
+    }
+   ],
+   "cmd": [
+    {
+     "gulf": "إِقْعُد",
+     "tr": "iqʿud",
+     "fusha": "اُقْعُدْ"
+    },
+    {
+     "gulf": "إِقْعُدي",
+     "tr": "iqʿudi",
+     "fusha": "اُقْعُدي"
+    },
+    {
+     "gulf": "إِقْعُدوا",
+     "tr": "iqʿudu",
+     "fusha": "اُقْعُدوا"
+    }
+   ],
+   "examples": [
+    {
+     "gulf": "أَنا قَعَدْت في البَيْت أَمْس",
+     "tr": "ana qaʿadt fil-bayt ams",
+     "fusha": "بَقيتُ في البَيْتِ أَمْسِ",
+     "en": "I stayed at home yesterday."
+    },
+    {
+     "gulf": "هي قَعَدَت في بَيْت أَبوها",
+     "tr": "hiya qaʿadat fi bayt abūha",
+     "fusha": "بَقِيَتْ في بَيْتِ أَبيها",
+     "en": "She stayed at her father's house."
+    },
+    {
+     "gulf": "أَنا وصَديقي رُحْنا بالي الشَّهَر إللي فات. أَنا قَعَدْت هِناك أُسْبوعين، بَس هو قَعَد ثَمانْية أَيّام بَس",
+     "tr": "ana w ṣadīqi ruḥna bāli esh-shahar elli fāt. ana qaʿadt hnāk usbūʿēn, bas huwa qaʿad thamānya ayyām bas",
+     "fusha": "ذَهَبْتُ أَنا وصَديقي إِلى بالي الشَّهْرَ الماضي. بَقيتُ هُناكَ أُسْبوعَيْنِ، لَكِنَّهُ بَقِيَ ثَمانِيَةَ أَيّامٍ فَقَط",
+     "en": "My friend and I went to Bali last month. I stayed there 2 weeks, but he only stayed 8 days."
+    },
+    {
+     "gulf": "أَنا أَقْعُد في البَيْت",
+     "tr": "ana aqʿud fil-bayt",
+     "fusha": "أَبْقى في البَيْتِ",
+     "en": "I stay at home."
+    },
+    {
+     "gulf": "إنْت تَقْعُد في السَّيّارَة",
+     "tr": "inta taqʿud fis-sayyāra",
+     "fusha": "أَنْتَ تَجْلِسُ في السَّيّارَةِ",
+     "en": "You (m.) sit in the car."
+    },
+    {
+     "gulf": "أَنا قاعِد هِنا مِن السّاعَة سِتَّة ونُص",
+     "tr": "ana qāʿid hina min es-sāʿa sitta w nuṣṣ",
+     "fusha": "أَنا جالِسٌ هُنا مُنْذُ السّاعَةِ السّادِسَةِ والنِّصْفِ",
+     "en": "I've been sitting here since half past six."
+    },
+    {
+     "gulf": "هي راح تَقْعُد في هذا الكُرْسي",
+     "tr": "hiya raḥ taqʿud fi hādha l-kursi",
+     "fusha": "سَتَجْلِسُ عَلى هذا الكُرْسِيِّ",
+     "en": "She will sit on this chair."
+    },
+    {
+     "gulf": "هُم راح يَقْعُدون في بَيْتْنا الأُسْبوع الجاي",
+     "tr": "hum raḥ yaqʿudūn fi baytna l-usbūʿ el-jāy",
+     "fusha": "سَيَبْقَوْنَ في بَيْتِنا الأُسْبوعَ القادِمَ",
+     "en": "They will stay at our house next week."
+    }
+   ],
+   "notes": [
+    "قعد means both “to sit” and “to stay (somewhere, for a while)”. The context tells you which: قعدت في الكرسي = I sat on the chair, قعدت هناك أسبوعين = I stayed there two weeks.",
+    "Participle (“sitting / staying right now”, or “have been … since”): قاعد (qāʿid) for a man, قاعدة (qāʿda) for a woman, قاعدين (qāʿdīn) for a group. Your notes spell the feminine قاعده: in a message that is common, but the proper spelling ends in ة.",
+    "Future: راح + present, as with every verb: هي راح تقعد = she will sit / stay.",
+    "Many Saudis say قعد with a g sound: gaʿad / yugʿud, and the command ugʿud. You will hear both.",
+    "In Fusha قعد is fine for “sit”, but جلس (jalasa) is more usual, and “stay” is بقي (baqiya). That is why the Fusha lines above switch verb.",
+    "بس does two jobs in the Bali sentence: first “but” (same as لكن), then at the end “only”. هو قعد ثمانية أيام بس = he only stayed eight days.",
+    "هذا (hādha) is “this” for a masculine noun, هذي (hādhi) for a feminine one. كرسي is masculine, so هذا الكرسي.",
+    "Your notes write الي فات: it is spelt إللي فات (elli fāt), “that passed” = last."
+   ]
+  },
+  {
    "slug": "write",
    "ar": "كتب / يكتب",
    "tr": "katab / yiktub",
