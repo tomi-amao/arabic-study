@@ -1129,4 +1129,95 @@ export const lessons: Lesson[] = [
       { ar: "بَعْد بُكْرَة", tr: "baʿd bukra", en: "the day after tomorrow", fusha: "بَعْدَ غَدٍ" },
     ],
   },
+  // ───────────────────────── Conversation ─────────────────────────
+  {
+    slug: "holiday-and-gym",
+    title: "Your week off & the gym",
+    ar: "الإجازَة والجيم",
+    tr: "al-ijāza wal-jīm",
+    summary: "A conversation lesson: asking about a week off, what else someone is doing, and how often and how long they go to the gym.",
+    sections: [
+      {
+        kind: "phrases",
+        title: "The conversation",
+        intro: "The questions and answers from the lesson, in the order they came up.",
+        items: [
+          { ar: "يَعْني عِنْدَك إجازَة أُسْبوع كامِل.", tr: "yaʿni ʿindak ijāza usbūʿ kāmil.", fusha: "يَعْني لَدَيْكَ إجازَةُ أُسْبوعٍ كامِل", en: "So you have a whole week off." },
+          { ar: "إيش راح تْسَوّي فيها؟", tr: "ēsh raḥ tsawwi fīha?", fusha: "ماذا سَتَفْعَلُ فيها؟", en: "What are you going to do with it? (lit. in it, the week off)" },
+          { ar: "إيش بَرْضو؟", tr: "ēsh barḍo?", fusha: "ماذا أَيْضاً؟", en: "What else?" },
+          { ar: "إيش كَمان؟", tr: "ēsh kamān?", en: "What else?" },
+          { ar: "إيش بَعْد؟", tr: "ēsh baʿd?", en: "What else?" },
+          { ar: "أَنا رُحْت أَمْس وراح أَروح الأَرْبِعاء.", tr: "ana ruḥt ams w raḥ arūḥ el-arbiʿā.", fusha: "ذَهَبْتُ أَمْسِ وسَأَذْهَبُ يَوْمَ الأَرْبِعاء", en: "I went yesterday and I'm going to go on Wednesday." },
+          { ar: "كَم يوم تْروح الجيم؟", tr: "kam yōm trūḥ el-jīm?", fusha: "كَمْ يَوْماً تَذْهَبُ إلى النّادي؟", en: "How many days do you go to the gym?" },
+          { ar: "كَم تُقْعُد في الجيم؟", tr: "kam tuqʿud fil-jīm?", fusha: "كَمْ تَبْقى في النّادي؟", en: "How long do you stay at the gym?" },
+          { ar: "تْسَوّي كارْدْيو وَلّا حَديد بَس؟", tr: "tsawwi kārdyo walla ḥadīd bass?", fusha: "هَلْ تُمارِسُ الكارْدْيو أَمْ الأَثْقالَ فَقَط؟", en: "Do you do cardio, or just weights?" },
+        ],
+      },
+      {
+        kind: "phrases",
+        title: "New words",
+        items: [
+          { ar: "عِنْدَك", tr: "ʿindak", fusha: "لَدَيْكَ", en: "you have (to a man; عِنْدِك to a woman)" },
+          { ar: "إجازَة", tr: "ijāza", fusha: "إجازَة / عُطْلَة", en: "holiday / time off" },
+          { ar: "كامِل", tr: "kāmil", en: "full / whole" },
+          { ar: "جيم", tr: "jīm", fusha: "النّادي الرِّياضي", en: "gym" },
+          { ar: "كارْدْيو", tr: "kārdyo", en: "cardio" },
+          { ar: "حَديد", tr: "ḥadīd", fusha: "أَثْقال", en: "weights (lit. iron)" },
+          { ar: "بَس", tr: "bass", fusha: "فَقَط", en: "only / just" },
+          { ar: "وَلّا", tr: "walla", fusha: "أَمْ", en: "or (in a question)" },
+          { ar: "بَرْضو / كَمان / بَعْد", tr: "barḍo / kamān / baʿd", fusha: "أَيْضاً", en: "also / too / else" },
+          { ar: "تُقْعُد", tr: "tuqʿud", en: "you stay (lit. you sit)" },
+          { ar: "مَرَّة", tr: "marra", en: "once / one time" },
+          { ar: "مَرّات", tr: "marrāt", en: "times (more than one)" },
+        ],
+      },
+      {
+        kind: "table",
+        title: "ـه and ـها: “it”",
+        intro: "Your teacher wrote these next to فيها {{fīha}}. Arabic has no separate word for “it”: a thing is “him” or “her”, depending on whether the noun is masculine or feminine.",
+        cols: [tx("The thing is…"), at("Ending"), at("“in it”"), tx("Example")],
+        rows: [
+          ["masculine (الأُسْبوع {{al-usbūʿ}})", "ـه|-uh / -h", "فيه|fīh", "إيش راح تسوي فيه؟ {{ēsh raḥ tsawwi fīh?}} What will you do in it (the week)?"],
+          ["feminine (الإجازَة {{al-ijāza}})", "ـها|-ha", "فيها|fīha", "إيش راح تسوي فيها؟ {{ēsh raḥ tsawwi fīha?}} What will you do in it (the week off)?"],
+        ],
+        highlight: [1],
+      },
+      {
+        kind: "note",
+        title: "راح two ways",
+        text:
+          "In أنا رحت أمس وراح أروح الأربعاء the same word does two jobs. رُحْت {{ruḥt}} is the past of the verb راح “to go”: I went. راح {{raḥ}} in front of a present verb is the future marker: راح أروح {{raḥ arūḥ}} = I'm going to go. So one sentence gives you past and future side by side.",
+      },
+      {
+        kind: "table",
+        title: "Answering “how many times?”",
+        intro: "مرة is one time and مرات is the plural. Two times uses the dual ending ـين, like يومين and أسبوعين in the time lesson.",
+        cols: [at("Arabic"), tx("Meaning")],
+        rows: [
+          ["مَرَّة في الأُسْبوع|marra fil-usbūʿ", "once a week"],
+          ["مَرَّتين|marratēn", "twice"],
+          ["ثَلاث مَرّات|thalāth marrāt", "three times"],
+          ["أَرْبَع مَرّات في الأُسْبوع|arbaʿ marrāt fil-usbūʿ", "four times a week"],
+          ["كُل يوم|kull yōm", "every day"],
+        ],
+      },
+      {
+        kind: "note",
+        tone: "fix",
+        title: "Spelling in your notes",
+        text:
+          "A few spellings to tidy up. اجازة is written إجازة, with the hamza under the alif. امس is أمس and الاربعاء is الأربعاء, both with the hamza on top. برضوا is usually written برضو {{barḍo}}: the extra alif after و only goes on verbs for “they”, like راحوا {{rāḥu}}. In a message you will see all of these without the hamza, so they are not wrong, just informal.",
+      },
+      {
+        kind: "tips",
+        items: [
+          "برضو, كمان and بعد all mean “also”. After إيش they mean “what else?”. Use whichever you like: كمان is the most widely understood across the Arab world.",
+          "كم يوم takes a singular noun: كم يوم (how many days), not كم أيام.",
+          "كم تقعد literally asks “how much do you sit?”. قعد means “to sit” and also “to stay”, so it is the natural way to ask how long.",
+          "Gulf Arabic drops إلى after راح, so تروح الجيم = you go to the gym.",
+          "Many Saudis say قعد with a g sound: tugʿud. Both are fine.",
+        ],
+      },
+    ],
+  },
 ];
