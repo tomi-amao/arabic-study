@@ -2527,6 +2527,389 @@
     "سمع covers both “hear” and “listen to”. Fusha often uses اِسْتَمَعَ إِلى for “listen to” on purpose.",
     "Same pattern as لعب: i in the past (simiʿ), a in the present (yismaʿ)."
    ]
+  },
+  {
+   "slug": "return",
+   "ar": "رِجَع / يِرْجَع",
+   "tr": "rijaʿ / yirjaʿ",
+   "en": "to go back / return",
+   "kind": "Common",
+   "core": false,
+   "past": [
+    {
+     "gulf": "رِجَعْت",
+     "tr": "rijaʿt",
+     "fusha": "رَجَعْتُ"
+    },
+    {
+     "gulf": "رِجَعْت",
+     "tr": "rijaʿt",
+     "fusha": "رَجَعْتَ"
+    },
+    {
+     "gulf": "رِجَعْتي",
+     "tr": "rijaʿti",
+     "fusha": "رَجَعْتِ"
+    },
+    {
+     "gulf": "رِجَع",
+     "tr": "rijaʿ",
+     "fusha": "رَجَعَ"
+    },
+    {
+     "gulf": "رِجْعَت",
+     "tr": "rijʿat",
+     "fusha": "رَجَعَتْ"
+    },
+    {
+     "gulf": "رِجَعْنا",
+     "tr": "rijaʿna",
+     "fusha": "رَجَعْنا"
+    },
+    {
+     "gulf": "رِجَعْتوا",
+     "tr": "rijaʿtu",
+     "fusha": "رَجَعْتُمْ"
+    },
+    {
+     "gulf": "رِجْعوا",
+     "tr": "rijʿu",
+     "fusha": "رَجَعوا"
+    }
+   ],
+   "pres": [
+    {
+     "gulf": "أَرْجَع",
+     "tr": "arjaʿ",
+     "fusha": "أَرْجِعُ"
+    },
+    {
+     "gulf": "تِرْجَع",
+     "tr": "tirjaʿ",
+     "fusha": "تَرْجِعُ"
+    },
+    {
+     "gulf": "تِرْجَعين",
+     "tr": "tirjaʿīn",
+     "fusha": "تَرْجِعينَ"
+    },
+    {
+     "gulf": "يِرْجَع",
+     "tr": "yirjaʿ",
+     "fusha": "يَرْجِعُ"
+    },
+    {
+     "gulf": "تِرْجَع",
+     "tr": "tirjaʿ",
+     "fusha": "تَرْجِعُ"
+    },
+    {
+     "gulf": "نِرْجَع",
+     "tr": "nirjaʿ",
+     "fusha": "نَرْجِعُ"
+    },
+    {
+     "gulf": "تِرْجَعون",
+     "tr": "tirjaʿūn",
+     "fusha": "تَرْجِعونَ"
+    },
+    {
+     "gulf": "يِرْجَعون",
+     "tr": "yirjaʿūn",
+     "fusha": "يَرْجِعونَ"
+    }
+   ],
+   "cmd": [
+    {
+     "gulf": "اِرْجَع",
+     "tr": "irjaʿ",
+     "fusha": "اِرْجِعْ"
+    },
+    {
+     "gulf": "اِرْجَعي",
+     "tr": "irjaʿi",
+     "fusha": "اِرْجِعي"
+    },
+    {
+     "gulf": "اِرْجَعوا",
+     "tr": "irjaʿu",
+     "fusha": "اِرْجِعوا"
+    }
+   ],
+   "examples": [
+    {
+     "gulf": "رِجَعْنا البيت",
+     "tr": "rijaʿna el-bēt",
+     "fusha": "رَجَعْنا إلى البَيْتِ",
+     "en": "We went back home."
+    },
+    {
+     "gulf": "مَتى راح تِرْجَع؟",
+     "tr": "mata raḥ tirjaʿ?",
+     "fusha": "مَتى سَتَرْجِعُ؟",
+     "en": "When will you come back? (to a man)"
+    }
+   ],
+   "notes": [
+    "Like راح, رجع needs no “to” before a place: رجعنا البيت = we went back home.",
+    "Your notes: انا ارجع / رجعت (I go back / I went back)."
+   ]
+  },
+  {
+   "slug": "answer",
+   "ar": "رَدّ / يِرُدّ",
+   "tr": "radd / yrudd",
+   "en": "to answer / reply",
+   "kind": "Doubled",
+   "core": false,
+   "past": [
+    {
+     "gulf": "رَدَّيْت",
+     "tr": "raddēt",
+     "fusha": "رَدَدْتُ"
+    },
+    {
+     "gulf": "رَدَّيْت",
+     "tr": "raddēt",
+     "fusha": "رَدَدْتَ"
+    },
+    {
+     "gulf": "رَدَّيْتي",
+     "tr": "raddēti",
+     "fusha": "رَدَدْتِ"
+    },
+    {
+     "gulf": "رَدّ",
+     "tr": "radd",
+     "fusha": "رَدَّ"
+    },
+    {
+     "gulf": "رَدَّت",
+     "tr": "raddat",
+     "fusha": "رَدَّتْ"
+    },
+    {
+     "gulf": "رَدَّيْنا",
+     "tr": "raddēna",
+     "fusha": "رَدَدْنا"
+    },
+    {
+     "gulf": "رَدَّيْتوا",
+     "tr": "raddētu",
+     "fusha": "رَدَدْتُمْ"
+    },
+    {
+     "gulf": "رَدّوا",
+     "tr": "raddu",
+     "fusha": "رَدّوا"
+    }
+   ],
+   "pres": [
+    {
+     "gulf": "أَرُدّ",
+     "tr": "arudd",
+     "fusha": "أَرُدُّ"
+    },
+    {
+     "gulf": "تِرُدّ",
+     "tr": "trudd",
+     "fusha": "تَرُدُّ"
+    },
+    {
+     "gulf": "تِرُدّين",
+     "tr": "truddīn",
+     "fusha": "تَرُدّينَ"
+    },
+    {
+     "gulf": "يِرُدّ",
+     "tr": "yrudd",
+     "fusha": "يَرُدُّ"
+    },
+    {
+     "gulf": "تِرُدّ",
+     "tr": "trudd",
+     "fusha": "تَرُدُّ"
+    },
+    {
+     "gulf": "نِرُدّ",
+     "tr": "nrudd",
+     "fusha": "نَرُدُّ"
+    },
+    {
+     "gulf": "تِرُدّون",
+     "tr": "truddūn",
+     "fusha": "تَرُدّونَ"
+    },
+    {
+     "gulf": "يِرُدّون",
+     "tr": "yruddūn",
+     "fusha": "يَرُدّونَ"
+    }
+   ],
+   "cmd": [
+    {
+     "gulf": "رُدّ",
+     "tr": "rudd",
+     "fusha": "رُدَّ"
+    },
+    {
+     "gulf": "رُدّي",
+     "tr": "ruddi",
+     "fusha": "رُدّي"
+    },
+    {
+     "gulf": "رُدّوا",
+     "tr": "ruddu",
+     "fusha": "رُدّوا"
+    }
+   ],
+   "examples": [
+    {
+     "gulf": "سِمِعْت اِتِّصالُه بَس ما رَدَّيْت عَلَيْه",
+     "tr": "simiʿt ittiṣāluh bas mā raddēt ʿalēh",
+     "fusha": "سَمِعْتُ اتِّصالَهُ لَكِنّي لَمْ أَرُدَّ عَلَيْهِ",
+     "en": "I heard his call, but I didn't answer him."
+    },
+    {
+     "gulf": "رُدّ عَلى الجَوّال",
+     "tr": "rudd ʿala el-jawwāl",
+     "fusha": "رُدَّ عَلى الهاتِفِ",
+     "en": "Answer the phone! (to a man)"
+    }
+   ],
+   "notes": [
+    "Always رد على + the person or thing you answer: رديت عليه = I answered him.",
+    "A doubled verb, like دقّ: it adds -ē- before the past endings (رد → رديت).",
+    "Your notes: انا ارد على / رديت على."
+   ]
+  },
+  {
+   "slug": "talk",
+   "ar": "تْكَلَّم / يِتْكَلَّم",
+   "tr": "tkallam / yitkallam",
+   "en": "to talk / speak",
+   "kind": "Common",
+   "core": false,
+   "past": [
+    {
+     "gulf": "تْكَلَّمْت",
+     "tr": "tkallamt",
+     "fusha": "تَكَلَّمْتُ"
+    },
+    {
+     "gulf": "تْكَلَّمْت",
+     "tr": "tkallamt",
+     "fusha": "تَكَلَّمْتَ"
+    },
+    {
+     "gulf": "تْكَلَّمْتي",
+     "tr": "tkallamti",
+     "fusha": "تَكَلَّمْتِ"
+    },
+    {
+     "gulf": "تْكَلَّم",
+     "tr": "tkallam",
+     "fusha": "تَكَلَّمَ"
+    },
+    {
+     "gulf": "تْكَلَّمَت",
+     "tr": "tkallamat",
+     "fusha": "تَكَلَّمَتْ"
+    },
+    {
+     "gulf": "تْكَلَّمْنا",
+     "tr": "tkallamna",
+     "fusha": "تَكَلَّمْنا"
+    },
+    {
+     "gulf": "تْكَلَّمْتوا",
+     "tr": "tkallamtu",
+     "fusha": "تَكَلَّمْتُمْ"
+    },
+    {
+     "gulf": "تْكَلَّموا",
+     "tr": "tkallamu",
+     "fusha": "تَكَلَّموا"
+    }
+   ],
+   "pres": [
+    {
+     "gulf": "أَتْكَلَّم",
+     "tr": "atkallam",
+     "fusha": "أَتَكَلَّمُ"
+    },
+    {
+     "gulf": "تِتْكَلَّم",
+     "tr": "titkallam",
+     "fusha": "تَتَكَلَّمُ"
+    },
+    {
+     "gulf": "تِتْكَلَّمين",
+     "tr": "titkallamīn",
+     "fusha": "تَتَكَلَّمينَ"
+    },
+    {
+     "gulf": "يِتْكَلَّم",
+     "tr": "yitkallam",
+     "fusha": "يَتَكَلَّمُ"
+    },
+    {
+     "gulf": "تِتْكَلَّم",
+     "tr": "titkallam",
+     "fusha": "تَتَكَلَّمُ"
+    },
+    {
+     "gulf": "نِتْكَلَّم",
+     "tr": "nitkallam",
+     "fusha": "نَتَكَلَّمُ"
+    },
+    {
+     "gulf": "تِتْكَلَّمون",
+     "tr": "titkallamūn",
+     "fusha": "تَتَكَلَّمونَ"
+    },
+    {
+     "gulf": "يِتْكَلَّمون",
+     "tr": "yitkallamūn",
+     "fusha": "يَتَكَلَّمونَ"
+    }
+   ],
+   "cmd": [
+    {
+     "gulf": "تْكَلَّم",
+     "tr": "tkallam",
+     "fusha": "تَكَلَّمْ"
+    },
+    {
+     "gulf": "تْكَلَّمي",
+     "tr": "tkallami",
+     "fusha": "تَكَلَّمي"
+    },
+    {
+     "gulf": "تْكَلَّموا",
+     "tr": "tkallamu",
+     "fusha": "تَكَلَّموا"
+    }
+   ],
+   "examples": [
+    {
+     "gulf": "قاعْدين يِتْكَلَّمون عَن يومْهُم",
+     "tr": "qāʿdīn yitkallamūn ʿan yōmhum",
+     "fusha": "يَتَكَلَّمونَ عَنْ يَوْمِهِم",
+     "en": "They're talking about their day."
+    },
+    {
+     "gulf": "تِتْكَلَّم عَرَبي؟",
+     "tr": "titkallam ʿarabi?",
+     "fusha": "هَلْ تَتَكَلَّمُ العَرَبِيَّةَ؟",
+     "en": "Do you speak Arabic? (to a man)"
+    }
+   ],
+   "notes": [
+    "Same pattern as تفرّج: a clipped تْـ in the past (tkallam), يِتْـ in the present (yitkallam).",
+    "تكلم عن = talk about; تكلم مع = talk with someone.",
+    "Your notes: انا اتكلم / انا تكلمت."
+   ]
   }
  ]
 }

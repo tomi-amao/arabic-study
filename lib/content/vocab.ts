@@ -30,6 +30,8 @@ export const extraVocab: VocabWord[] = [
   { ar: "طالِب", tr: "ṭālib", en: "student (male)", topic: fam },
   { ar: "طالِبَة", tr: "ṭāliba", en: "student (female)", topic: fam },
   { ar: "أَطْفال", tr: "aṭfāl", en: "children", topic: fam },
+  { ar: "أَهَل", tr: "ahal", en: "family / your people (everyday word)", fusha: "أَهْل", topic: fam },
+  { ar: "عائِلَة", tr: "ʿāʾila", en: "family (more formal)", topic: fam },
 
   // Places & things
   { ar: "سوق", tr: "sūq", en: "market", topic: thing },
@@ -68,6 +70,10 @@ export const extraVocab: VocabWord[] = [
   { ar: "مَدينَة", tr: "madīna", en: "city", topic: thing },
   { ar: "قِطَّة", tr: "qiṭṭa", en: "cat", topic: thing },
   { ar: "طائِرَة", tr: "ṭāʾira", en: "plane", topic: thing },
+  { ar: "اِتِّصال", tr: "ittiṣāl", en: "a (phone) call", topic: thing },
+  { ar: "موسيقى", tr: "mūsīqa", en: "music", topic: thing },
+  { ar: "أَغاني", tr: "aghāni", en: "songs", topic: thing },
+  { ar: "أُغْنِيَة", tr: "ughniya", en: "a song", topic: thing },
 
   // Food & drink
   { ar: "أَكِل", tr: "akil", en: "food", fusha: "طَعام", topic: food },
@@ -83,6 +89,8 @@ export const extraVocab: VocabWord[] = [
   { ar: "بِالعادَة", tr: "bil-ʿāda", en: "usually", fusha: "عادَةً", topic: time },
   { ar: "لَمّا", tr: "lamma", en: "when (not a question)", fusha: "عِنْدَما", topic: time },
   { ar: "الصُّبْح", tr: "eṣ-ṣubḥ", en: "(in) the morning", topic: time },
+  { ar: "بَعْدين", tr: "baʿdēn", en: "then / later", fusha: "بَعْدَ ذلِكَ", topic: time },
+  { ar: "يوم الإثْنَين", tr: "yōm el-ithnēn", en: "on Monday (يوم + day = on …day)", topic: time, kind: "phrase" },
 
   // Little words
   { ar: "و", tr: "w / wa", en: "and", topic: link },
@@ -102,6 +110,13 @@ export const extraVocab: VocabWord[] = [
   { ar: "لِمين", tr: "li-mīn", en: "to whom / for who", fusha: "لِمَن", topic: link },
   { ar: "لَنا", tr: "lana", en: "for us", topic: link },
   { ar: "لَك / لِك", tr: "lak / lik", en: "for you (m. / f.)", topic: link },
+  { ar: "شْوَيَّة / شْوَي", tr: "shwayya / shway", en: "some / a little", fusha: "بَعْض / قَليل", topic: link },
+  { ar: "بَعْض", tr: "baʿḍ", en: "some (more formal)", topic: link },
+  { ar: "عَشان", tr: "ʿashān", en: "so that / to; because", fusha: "لِكَي / لِأَنَّ", topic: link },
+  { ar: "إِنّ", tr: "inn", en: "that (إنك = that you)", fusha: "أَنَّ", topic: link },
+  { ar: "بَرّا", tr: "barra", en: "out / outside", fusha: "خارِج", topic: link },
+  { ar: "عَن", tr: "ʿan", en: "about", topic: link },
+  { ar: "قال لي / قالّي", tr: "qālli", en: "he told me", topic: link, kind: "phrase" },
   { ar: "ـه", tr: "-uh", en: "his / him / it (ending)", topic: link, kind: "word" },
   { ar: "ـها", tr: "-ha", en: "her / it (ending)", topic: link, kind: "word" },
 
@@ -113,4 +128,6 @@ export const extraVocab: VocabWord[] = [
   { ar: "رايِح", tr: "rāyiḥ", en: "going / on the way (m.)", topic: verb },
   { ar: "رايْحَة", tr: "rāyḥa", en: "going / on the way (f.)", topic: verb },
   { ar: "رايْحين", tr: "rāyḥīn", en: "going / on the way (plural)", topic: verb },
+  { ar: "أَبْغى", tr: "abgha", en: "I want (+ a present verb = I want to …)", fusha: "أُريد", topic: verb },
+  { ar: "تِبْغى / تِبْغين", tr: "tibgha / tibghīn", en: "you want (m. / f.)", fusha: "تُريد / تُريدين", topic: verb },
 ];

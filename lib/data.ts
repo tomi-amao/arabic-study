@@ -104,7 +104,7 @@ const PAST: Record<string, string> = {
   go: "went", see: "saw", make: "made / did", read: "read", buy: "bought", write: "wrote",
   drink: "drank", eat: "ate", take: "took", say: "said", sleep: "slept", come: "came",
   watch: "watched", play: "played", walk: "walked / left", call: "called", hear: "heard", be: "was",
-  sit: "sat / stayed",
+  sit: "sat / stayed", return: "went back / returned", answer: "answered / replied", talk: "talked / spoke",
 };
 const PRES: Record<string, string> = { be: "will be / may be" };
 const CMD: Record<string, string> = { be: "be" };
